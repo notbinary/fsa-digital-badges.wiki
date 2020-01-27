@@ -1,4 +1,4 @@
-# Service Title
+#  Food Health Rating Scheme (FHRS) Digital Badges
 
 <img src="https://github.com/notbinary/discovery-template/blob/master/Assets/DiscoveryLogo.png" width=120px/>
 
