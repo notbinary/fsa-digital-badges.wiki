@@ -1,4 +1,5 @@
 **Discovery**
+
 - [Executive summary](Home)
 - [Methodology](Methodology)
 - [Timeline & ceremonies](Timeline-&-ceremonies)
@@ -13,6 +14,7 @@
 - [Moving to Alpha](Moving-to-alpha)
 
 **Service**
+
 - [Service overview](Service-overview)
 - [Service context](Service-context)
 - [Governance overview](Governance-overview)
@@ -21,34 +23,44 @@
 - [Service pain & opportunities](Service-pain-&-opportunities)
 
 **Policy & legislation**
+
 - [Legislation overview](Legislation-overview)
 - [Policy overview](Policy-overview)
 
 **Users**
+
 - [User personas & segments](User-personas-&-segments)
 - [User needs](User-needs)
 - [User journey map](User-journey-map)
 - [User pain & opportunities](User-pain-&-opportunities)
 
 **Operations**
+
 - [Volumes & metrics](Volumes-&-metrics)
 - [Service process](Service-process)
 - [Service capabilities](Service-capabilities)
 - [Operations pain & opportunities](Operations-pain-&-opportunities)
 
 **Technology**
+
 - [Technology overview](Technology-overview)
 - [Technology assets](Technology-assets)
 - [Common components](Common-components)
 - [Technology pain & opportunities](Technology-pain-&-opportunities)
 
 **Data**
+
 - [Data assets](Data-assets)
 - [Data flow](Data-flow)
 - [Privacy Impact Assessment](Privacy-impact-assessment)
 - [Data pain & opportunities](Data-pain-&-opportunities)
 
 **How to guides**
+
 - [Markdown cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 - [How to clone this wiki](How-to-clone-this-wiki)
 - [How to insert a picture or file](How-to-insert-a-picture-or-file)
+
+**Tools**
+
+- [Upload an image or file](https://fsa-digital-badges.herokuapp.com/)
