@@ -7,7 +7,7 @@
 - [Team](Team)
 - [Principles](Principles)
 - [Working open](Working-open)
-- [Week notes](Week-notes)
+- [Week notes](https://github.com/notbinary/fsa-weeknotes/wiki#digital-badges)
 - [Show & tells](Show-&-tells)
 - [Retrospectives](Retrospectives)
 - [Recommendations](Recommendations)
