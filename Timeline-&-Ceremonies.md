@@ -1,25 +1,25 @@
 # Timeline
 ## Start
-DD MM YYYY
+27/01/20
 ## Duration
-X weeks
+5 weeks
 ## End
 DD MM YYYY
 ## Sprint cycles
-Weekly / Fortnightly
+Weekly 
 
 # Ceremonies
 ## Daily stand-up
-Weekdays, HH:MM - HH:MM
+Weekdays, 09:30 - 09:45
 
 @ ...
 
 ## Show & tell
-Thursday, HH:MM - HH:MM
+Wednesday, 14:00 - 15:00
 
-@ ...
+@ Cardiff and the internet
 
 ## Retrospective & sprint planning
-Thursday, HH:MM - HH:MM 
+Wednesday, 15:30 - 16:00 
 
-@ ...
+@ Cardiff
