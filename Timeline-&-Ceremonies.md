@@ -12,7 +12,7 @@ Weekly
 ## Daily stand-up
 Weekdays, 09:30 - 09:45
 
-@ ...
+@ The internet
 
 ## Show & tell
 Wednesday, 14:00 - 15:00
