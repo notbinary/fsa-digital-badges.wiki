@@ -4,7 +4,7 @@
 ## Duration
 5 weeks
 ## End
-DD MM YYYY
+28/02/20
 ## Sprint cycles
 Weekly 
 
