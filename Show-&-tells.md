@@ -1,13 +1,13 @@
-## Sprint 1 (29/01/20 - 05/02/20)
+## Sprint 0 (29/01/20 - 05/02/20)
 
 Kick-off and setup
 
-## Sprint 2 (03/02/20 - 07/02/20)
+## Sprint 1 (03/02/20 - 07/02/20)
 [Slides](https://docs.google.com/presentation/d/1PmO6pDvsivUDX7W4lNCaHpzkhO8Dbkr1yLvDi8qP1m8/edit#slide=id.g76a4c78275_0_0)
 
-[Video]()
+[Video](https://vimeo.com/391448625)
 
-## Sprint 3 (10/02/20 - 14/02/20)
+## Sprint 2 (10/02/20 - 14/02/20)
 
 [Slides](https://docs.google.com/presentation/d/179msW_y9bjS3W9M2vGV-gkXO2BTfoaECObIXx9oAz0k/edit?usp=sharing)
 
