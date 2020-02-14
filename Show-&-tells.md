@@ -12,3 +12,15 @@ Kick-off and setup
 [Slides](https://docs.google.com/presentation/d/179msW_y9bjS3W9M2vGV-gkXO2BTfoaECObIXx9oAz0k/edit?usp=sharing)
 
 [Video]()
+
+## Sprint 3 (17/02/20 - 21/02/20)
+
+[Slides]()
+
+[Video]()
+
+## Sprint 4 (24/02/20 - 28/02/20)
+
+[Slides - Final playback]()
+
+[Video]()
