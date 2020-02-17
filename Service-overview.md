@@ -6,10 +6,6 @@ FHRS inspections are conducted by Local Authorities (LAs), who determine their r
 
 The service currently only includes the display of physical stickers, but both Wales and Northern Ireland are implementing mandatory display of digital badges. Consumers are presented with a food businesses’ hygiene rating when they make a food purchase online.
 
-## Mission
-
-Introduce digital badges so that consumers are presented with a food businesses’ hygiene rating at the point of choice when they make a food purchase online.
-
 ## Service components
 
 INSERT IMAGE
