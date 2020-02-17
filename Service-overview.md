@@ -16,8 +16,8 @@ Goals
 
 Service components
 
-Area | Steps  
---- | --- 
+Area | Step 1 | Step 2 | Step 3 | Step 4 | Step 5 | Step 6 | Step 7 | Step 8 | Step 9    
+--- | --- | --- | --- | --- | --- | --- | --- | ---
 Issue | Identify| Plan inspections | Inspect | Share rating with business | Issue rating | Confirmation period (appeal) | Rating live | Scheduled re- inspection  
 Display | Receive rating | Display sticker | Follow instructions to source digital badge | Embed/upload digital badge on website | Display online | Keep updated  
 User | Trigger | Research | Filter | Choose | Experience (eat food) | Review or complain
