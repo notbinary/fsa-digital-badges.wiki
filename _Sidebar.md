@@ -1,15 +1,19 @@
-**Discovery**
+**Project**
 
 - [Executive summary](Home)
 - [Methodology](Methodology)
-- [Timeline & ceremonies](Timeline-&-ceremonies)
-- [Problem statement, hypothesis & goals](Problem-statement,-hypothesis-&-goals)
-- [Team](Team)
 - [Principles](Principles)
+- [Team](Team)
 - [Working open](Working-open)
+- [Timeline & ceremonies](Timeline-&-ceremonies)
 - [Week notes](https://github.com/notbinary/fsa-weeknotes/wiki#digital-badges)
 - [Show & tells](Show-&-tells)
 - [Retrospectives](Retrospectives)
+
+
+**Discovery**
+- [Problem statement, hypothesis & goals](Problem-statement,-hypothesis-&-goals)
+- Findings 
 - [Recommendations](Recommendations)
 - [Moving to Alpha](Moving-to-alpha)
 
