@@ -4,7 +4,7 @@ The Food Hygiene Rating Scheme scores are derived from the Food Law Code of Prac
 
 ### England 
 Food Law Code of Practice (England)  is issued under section 40(1) of the Food Safety Act 19901 (the
-Act), Regulation 26(1) of the Food Safety and Hygiene (England) Regulations 20132, and Regulation 6(1) of the Official Feed and Food Controls (England) Regulations20093, which empower the Secretary of State to issue codes of practice concerning the execution and enforcement of that legislation by Competent Authorities. It relates to
+Act), Regulation 26(1) of the Food Safety and Hygiene (England) Regulations 20132, and Regulation 6(1) of the Official Feed and Food Controls (England) Regulations 20093, which empower the Secretary of State to issue codes of practice concerning the execution and enforcement of that legislation by Competent Authorities. It relates to
 England only.
 
 ### Northern Ireland 
