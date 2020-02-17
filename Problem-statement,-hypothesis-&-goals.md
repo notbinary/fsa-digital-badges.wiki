@@ -18,4 +18,4 @@ This discovery goal is to inform the next phase of the Digital Badges project. T
 
 ## Our Hypothesis
 
-...
+TO BE COMPLETED AT END OF DISCO
