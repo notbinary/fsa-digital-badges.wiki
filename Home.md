@@ -5,7 +5,7 @@
 
 This wiki contains documentation describing the Food Hygiene Rating Scheme (FHRS) Digital Badges Service. It is intended to be a place where the squad (team) can keep track of progress and document their findings from the discovery, and extend into the full lifecycle of the service if it progresses to Alpha (and beyond). It is also intended to be a 'homepage' where the squad can signpost to data and information that exists elsewhere.
 
-This discovery goal is to inform the next phase of the Digital Badges project. These will include:
+This discovery goal is to inform the next phase of the Digital Badges service. These will include:
 
 - Recommendations for final suite of badges which are **compliant** with appropriate requirements and available for businesses to use
 - Findings and recommendations to inform the **development of policies** regarding mandatory requirements for FHRS on-line display. 
