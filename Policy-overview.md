@@ -1,5 +1,3 @@
-Policy overview.
-
 The policies that govern the service are all in place to maintain the safety and standards around food, ensure it is safe to eat, and it is what it says it is. The agency publish extensive [business guidance](https://www.food.gov.uk/business-guidance) that covers the full breadth of legislation that needs to be covered.
 
 The FSA does have remit in in England and Wales, by district and London borough councils, the Common Council of the City of London and the Council of the Isles of Scilly.
