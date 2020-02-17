@@ -1,5 +1,3 @@
-Legislation overview
-
 Most of food law is owned by the Policy teams within the FSA or other government departments (OGDs).
 
 The Food Hygiene Rating Scheme scores are derived from the Food Law Code of Practices, these give instructions that local authorities must consider when enforcing food law. Local authorities need to follow and implement the relevant sections of the Code that apply.  
@@ -19,8 +17,6 @@ to Northern Ireland only.
 Food Law Code of Practice (Wales) is issued under section 40 (1) of the Food Safety
 Act 1990 (the Act), regulation 24 of the Food Hygiene (Wales) Regulations 20061, and regulation 6 of the Official Feed and Food Controls (Wales) Regulations 20092, which empower the Welsh Ministers to issue codes of practice concerning the execution and enforcement of that legislation by Food Authorities. It relates to Wales only
 
-
-
-FSA legislative landscape 
+## FSA legislative landscape 
 
 ![Uploaded file](uploads/fsa_legislation_overview.jpg)
