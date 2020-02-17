@@ -19,4 +19,6 @@ Act 1990 (the Act), regulation 24 of the Food Hygiene (Wales) Regulations 20061,
 
 ## FSA legislative landscape 
 
+A full view of the legislation that governs the agency is shown in this graphic:
+
 ![Uploaded file](uploads/fsa_legislation_overview.jpg)
