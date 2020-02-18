@@ -19,4 +19,6 @@ This discovery goal is to inform the next phase of the Digital Badges project. T
 ## Our Hypothesis
 
 We hypothesise that: 
-- TO BE COMPLETED AT END OF DISCO
+
+- That there will limited technical ability 
+- Consumers want to see the full FHRS badge at the point of choice
