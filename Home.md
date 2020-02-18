@@ -20,7 +20,9 @@ This discovery goal is to inform the next phase of the Digital Badges service. T
 
 ## Policy & legislation
 
-[Insert a brief overview of the policy & legislation that governs the service]
+The Food Hygiene Rating Scheme scores are derived from the Food Law Code of Practices, these give instructions that local authorities must consider when enforcing food law. Local authorities need to follow and implement the relevant sections of the Code that apply.
+
+The policies that govern the service are all in place to maintain the safety and standards around food, ensure it is safe to eat, and it is what it says it is. 
 
 [Read more...](Legislation-overview)
 
