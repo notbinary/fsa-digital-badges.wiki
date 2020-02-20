@@ -35,31 +35,30 @@
 - [User personas & segments](User-personas-&-segments)
 - [User needs](User-needs)
 - [User journey map](User-journey-map)
-- [User pain & opportunities](User-pain-&-opportunities)
+
 
 
 **Policy**
 - Timeframe 
 - FHRS badge issue 
 - Local authority process
-- Policy pain & opportunities
+
 
 **Technology and data**
 
 - [Technology overview](Technology-overview)
 - [Technology assets](Technology-assets)
 - [Common components](Common-components)
-- [Technology pain & opportunities](Technology-pain-&-opportunities)
 - [Data assets](Data-assets)
 - [Data flow](Data-flow)
 - [Privacy Impact Assessment](Privacy-impact-assessment)
-- [Data pain & opportunities](Data-pain-&-opportunities)
+
 
 **Implementation**
 
 - Communication plan
 - Enforcement
-- Implementation pain & opportunities
+
 
 **How to guides**
 
