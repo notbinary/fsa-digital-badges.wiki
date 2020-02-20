@@ -10,7 +10,6 @@
 - [Show & tells](Show-&-tells)
 - [Retrospectives](Retrospectives)
 
-
 **Discovery**
 - [Problem statement, hypothesis & goals](Problem-statement,-hypothesis-&-goals)
 - [Findings](Findings) 
@@ -31,9 +30,8 @@
 - [Legislation overview](Legislation-overview)
 - [Policy overview](Policy-overview)
 
-**Design**
-- Overview 
-- Digital badge display
+**Design** 
+- [Digital badge designs](Digital-badge-designs)
 - [User personas & segments](User-personas-&-segments)
 - [User needs](User-needs)
 - [User journey map](User-journey-map)
