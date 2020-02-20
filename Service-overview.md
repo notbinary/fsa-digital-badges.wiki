@@ -9,10 +9,7 @@ The service currently only includes the display of physical stickers, but both W
 ## Service components
 
 INSERT IMAGE
-Issue | Identify| Plan inspections | Inspect | Share rating with business | Issue rating | Confirmation period (appeal) | Rating live | Scheduled re- inspection  
-Display | Receive rating | Display sticker | Follow instructions to source digital badge | Embed/upload digital badge on website | Display online | Keep updated  
-User | Trigger | Research | Filter | Choose | Experience (eat food) | Review or complain
-Enforce | Issue rating | Check display | Warn | Enforcement (fine) | Enforcement escalation (closure)
+
 
 
 
