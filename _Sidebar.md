@@ -51,7 +51,7 @@
 - [Common components](Common-components)
 - [Data assets](Data-assets)
 - [Data flow](Data-flow)
-- [Privacy Impact Assessment](Privacy-impact-assessment)
+- [Data privacy](Data-privacy)
 
 
 **Implementation**
