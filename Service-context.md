@@ -18,7 +18,8 @@ The scheme gives businesses a rating from 5 to 0 which is displayed at their pre
  
 The scheme is set out in law in Wales and Northern Ireland but display of the rating sticker is voluntary in England. 
 
-INSERT IMAGE OF FHRS BADGE
+![Uploaded file](uploads/FHRS_badges.jpg)
+
 Food Hygiene Rating Sticker with a rating of five
 
 ### What the rating covers
