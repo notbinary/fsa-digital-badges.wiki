@@ -31,6 +31,45 @@
 - [Legislation overview](Legislation-overview)
 - [Policy overview](Policy-overview)
 
+**Design**
+- Overview 
+- Digital badge display
+- Challenges and opportunities 
+
+**Policy**
+- Timeframe 
+- FHRS badge issue 
+- Local authority process
+- Challenges and opportunities 
+
+**Technology and data**
+
+- [Technology overview](Technology-overview)
+- [Technology assets](Technology-assets)
+- [Common components](Common-components)
+- [Technology pain & opportunities](Technology-pain-&-opportunities)
+- [Data assets](Data-assets)
+- [Data flow](Data-flow)
+- [Privacy Impact Assessment](Privacy-impact-assessment)
+- [Data pain & opportunities](Data-pain-&-opportunities)
+
+**Implementation**
+
+- Communication plan
+- Enforcement
+- Challenges and opportunities 
+
+**How to guides**
+
+- [Markdown cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+- [How to clone this wiki](How-to-clone-this-wiki)
+- [How to insert a picture or file](How-to-insert-a-picture-or-file)
+
+**Tools**
+
+- [Upload an image or file](https://fsa-digital-badges.herokuapp.com/)
+
+REMOVE???
 **Users**
 
 - [User personas & segments](User-personas-&-segments)
@@ -45,26 +84,6 @@
 - [Service capabilities](Service-capabilities)
 - [Operations pain & opportunities](Operations-pain-&-opportunities)
 
-**Technology**
 
-- [Technology overview](Technology-overview)
-- [Technology assets](Technology-assets)
-- [Common components](Common-components)
-- [Technology pain & opportunities](Technology-pain-&-opportunities)
 
-**Data**
 
-- [Data assets](Data-assets)
-- [Data flow](Data-flow)
-- [Privacy Impact Assessment](Privacy-impact-assessment)
-- [Data pain & opportunities](Data-pain-&-opportunities)
-
-**How to guides**
-
-- [Markdown cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
-- [How to clone this wiki](How-to-clone-this-wiki)
-- [How to insert a picture or file](How-to-insert-a-picture-or-file)
-
-**Tools**
-
-- [Upload an image or file](https://fsa-digital-badges.herokuapp.com/)
