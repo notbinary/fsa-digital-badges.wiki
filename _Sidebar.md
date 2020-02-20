@@ -34,13 +34,17 @@
 **Design**
 - Overview 
 - Digital badge display
-- Challenges and opportunities 
+- [User personas & segments](User-personas-&-segments)
+- [User needs](User-needs)
+- [User journey map](User-journey-map)
+- [User pain & opportunities](User-pain-&-opportunities)
+
 
 **Policy**
 - Timeframe 
 - FHRS badge issue 
 - Local authority process
-- Challenges and opportunities 
+- Policy pain & opportunities
 
 **Technology and data**
 
@@ -57,7 +61,7 @@
 
 - Communication plan
 - Enforcement
-- Challenges and opportunities 
+- Implementation pain & opportunities
 
 **How to guides**
 
@@ -70,12 +74,10 @@
 - [Upload an image or file](https://fsa-digital-badges.herokuapp.com/)
 
 REMOVE???
-**Users**
 
-- [User personas & segments](User-personas-&-segments)
-- [User needs](User-needs)
-- [User journey map](User-journey-map)
-- [User pain & opportunities](User-pain-&-opportunities)
+
+
+
 
 **Operations**
 
