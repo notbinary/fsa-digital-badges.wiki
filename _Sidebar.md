@@ -13,7 +13,7 @@
 
 **Discovery**
 - [Problem statement, hypothesis & goals](Problem-statement,-hypothesis-&-goals)
-- Findings 
+- [Findings](Findings) 
 - [Recommendations](Recommendations)
 - [Moving to Alpha](Moving-to-alpha)
 
