@@ -1,5 +1,3 @@
-# Food Hygiene Rating Scheme context 
-
 The scheme helps you choose where to eat out or shop for food by giving you clear information about the businesses’ hygiene standards. We run the scheme in partnership with local authorities in England, Wales and Northern Ireland.
 
 Food Standards Scotland operates a similar scheme known as Food Hygiene Information Scheme (FHIS). 
