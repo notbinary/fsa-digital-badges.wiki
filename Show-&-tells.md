@@ -15,7 +15,7 @@ Kick-off and setup
 
 ## Sprint 3 (17/02/20 - 21/02/20)
 
-[Slides]()
+[Slides](https://drive.google.com/open?id=1NUD5_avSg4oSWEWlv3qA1z1Zj4oFvUSztCOBOUX09uw)
 
 [Video]()
 
