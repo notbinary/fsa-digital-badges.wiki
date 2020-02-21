@@ -9,10 +9,10 @@ This wiki contains documentation describing the Food Hygiene Rating Scheme (FHRS
 
 This discovery goal is to inform the next phase of the Digital Badges service. These will include:
 
-- Design: Recommendations for final suite of badges which are **compliant** with appropriate requirements and available for businesses to use
-- Policy: Findings and recommendations to inform the **development of policies** regarding mandatory requirements for FHRS on-line display. 
-- Tech: Identification of **technical requirements** including API integration and how badges are kept current (such as a technical model and high-level requirements in the form of epic user stories)
-- Implementation: Identification of service requirements for implementation such as **technical support and guidance** for businesses implementing digital badges.  
+- **Design**: Recommendations for final suite of badges which are **compliant** with appropriate requirements and available for businesses to use
+- **Policy**: Findings and recommendations to inform the **development of policies** regarding mandatory requirements for FHRS on-line display. 
+- **Technology and data**: Identification of **technical requirements** including API integration and how badges are kept current (such as a technical model and high-level requirements in the form of epic user stories)
+- **Implementation**: Identification of service requirements for implementation such as **technical support and guidance** for businesses implementing digital badges.  
 
 ## Service
 
