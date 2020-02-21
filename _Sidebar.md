@@ -1,6 +1,6 @@
 **Project**
 
-- [Executive summary](Home)
+- [Home](Home)
 - [Methodology](Methodology)
 - [Principles](Principles)
 - [Team](Team)
