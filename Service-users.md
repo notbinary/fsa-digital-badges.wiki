@@ -18,17 +18,25 @@ For this project were asked to consider all types of food business which include
 * Primary Producers
 
 We focused initially on:
-Hospitality – so restaurants, hotels, takeaways
-Aggregators – Just Eat etc but also Trivago, Book a table etc
-Business to business – Manufacturers/Processors/Distributors/Transporters
+* Hospitality – so restaurants, hotels, takeaways
+* Aggregators – Just Eat etc but also Trivago, Book a table etc
+* Business to business – Manufacturers/Processors/Distributors/Transporters
 
-However the food business industry is incredibly diverse, and in this context the structure of the organisation had more impact on how they would engage with the service.
+However the food business industry is incredibly diverse, and in this context the structure and operating models of the organisation had more impact on how they would engage and use the service.
 
-We have identified the following operating models:
-Owner/operator
-Chain - multiple sites for a single brand
-Group - multiple sites, multiple brands one head office (shared payroll)
-Franchise - Owning body overseeing multiple owner/operators
+We have identified the following operating models (there are doubt other operating models we've not yet identified):
+* Owner/operator (single owner run businesses)
+* Chain - multiple sites for a single brand
+* Group - multiple sites, multiple brands, one head office (shared payroll)
+* Franchise/managed partnerships - Owning body overseeing multiple operators with a single brand (centrally managed web team)
+* Leased/Tenanted - Owning body overseeing multiple single site owner/operators
+* Aggregators 
+* Virtual brands
+* Dark kitchens
+* Unregistered businesses - such as facebook marketplace seller
+
+
+***
 
 Internally at the Food Standards Agency, there are a number of teams which would need to work together to deliver a cohesive service. These include (but aren't limited to):
 * Policy team
@@ -40,7 +48,6 @@ Internally at the Food Standards Agency, there are a number of teams which would
 
 Local Authorities
 * Environmental Health Officers
-* Tech and data governance
 
 
 
