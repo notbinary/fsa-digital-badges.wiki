@@ -15,7 +15,7 @@
 - [Discovery method](Discovery-method) 
 - [Service Assessment](Service-Assessment)
 
-What we learned 
+**What we learned** 
 - [Insights](Insights) 
 - [Recommendations](Recommendations)
 - [Moving to Alpha](Moving-to-alpha)
