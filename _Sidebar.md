@@ -12,7 +12,7 @@
 
 **Discovery background**
 - [Problem statement, hypothesis & goals](Problem-statement,-hypothesis-&-goals)
-- [Method](Method) 
+- [Discovery method](Discovery-method) 
 - [Service Assessment](Service-Assessment)
 
 What we learned 
