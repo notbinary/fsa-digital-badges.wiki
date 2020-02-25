@@ -29,7 +29,7 @@
 **Future service design** 
 - [Future service blueprint](Future-service-blueprint)
 - [Digital badge designs](Digital-badge-designs)
-- [Technology overview](Technology-overview)
+- [Technology recommendations](Technology-recommendations)
 - [Recommendations](Recommendations)
 - [Moving to Alpha](Moving-to-alpha)
 
