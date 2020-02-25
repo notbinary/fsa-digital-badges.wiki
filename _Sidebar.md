@@ -20,6 +20,7 @@
 - [Service context](Service-context)
 - [Legislation overview](Legislation-overview)
 - [Policy overview](Policy-overview)
+- [Data privacy](Data-privacy)
 - [Service experience blueprint](Service-experience-blueprint)
 
 **What we learned** 
@@ -44,7 +45,7 @@
 REMOVE AND DELETE???
 
 
-- [Data privacy](Data-privacy)
+
 - [Volumes & metrics](Volumes-&-metrics)
 - [Service process](Service-process)
 - [Service capabilities](Service-capabilities)
