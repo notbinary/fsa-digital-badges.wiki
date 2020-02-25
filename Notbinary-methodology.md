@@ -20,7 +20,7 @@ A recent addition to our ways of working is a commitment to following the advice
 
 The team: 
 - Uses sprint planning to commit to a set of tasks to achieve within a sprint
-- Maintains an open [project board](https://trello.com/b/D71sSLIN)
+- Maintains an open [project board](https://trello.com/b/y8hdFOpf/fsa-digital-badges-discovery)
 - Works with the Product Owner to define and prioritise the backlog
 - Regularly conducts sprint retrospectives
 - Conduct weekly show & tells
