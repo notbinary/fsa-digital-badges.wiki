@@ -1,5 +1,5 @@
 ## Business needs
-* The process to be simple and easy. Digital skills likely to be varied, and not necessarily a priority
+* The process needs to be simple and easy. Digital skills likely to be varied, and not necessarily a priority
 * Clear guidance of how to implement and placement guidelines and examples
 * Flexibility of badges to work in context of their brand and site design
 * Support if things go wrong 
@@ -10,7 +10,8 @@
 * Consistency of experience with Local Authorities - examples include: timeliness of service, receiving all ratings at head offices for group businesses
 
 ## Business Pain points
-
+Businesses often follow lots of other guidelines and internal audits. For them FHRS is only one part of this, but will be the one that is visible
+They may feel the rating is unfair as it is only a snapshot of the business on one day, and somewhat subjective to the inspector
 Specific needs/pain points relating to operating model variance
 ### Owner/operator 
 * Time lags in the ratings process can impact these businesses, especially if they rely on getting a 3 or over rating to be able to trade on aggregate sites
