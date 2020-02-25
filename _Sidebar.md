@@ -5,14 +5,14 @@
 - [Principles](Principles)
 - [Team](Team)
 - [Working open](Working-open)
+
+**Discovery**
+- [Problem statement, hypothesis & goals](Problem-statement,-hypothesis-&-goals)
+- [Discovery method](Discovery-method) 
 - [Timeline & ceremonies](Timeline-&-ceremonies)
 - [Week notes](https://github.com/notbinary/fsa-weeknotes/wiki#digital-badges)
 - [Show & tells](Show-&-tells)
 - [Retrospectives](Retrospectives)
-
-**Discovery background**
-- [Problem statement, hypothesis & goals](Problem-statement,-hypothesis-&-goals)
-- [Discovery method](Discovery-method) 
 - [Service Assessment](Service-Assessment)
 
 **What we learned** 
