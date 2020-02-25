@@ -1,4 +1,4 @@
-Business needs:
+## Business needs
 * The process to be simple and easy. Digital skills likely to be varied, and not necessarily a priority
 * Clear guidance of how to implement and placement guidelines and examples
 * Flexibility of badges to work in context of their brand and site design
@@ -9,7 +9,7 @@ Business needs:
 * Fair warning before policy is introduced, so they know what is coming
 * Consistency of experience with Local Authorities - examples include: timeliness of service, receiving all ratings at head offices for group businesses
 
-Business Pain points
+## Business Pain points
 
 Specific needs/pain points relating to operating model variance
 ### Owner/operator 
@@ -31,9 +31,12 @@ Specific needs/pain points relating to operating model variance
 * Don't want to receive multiple ratings for the different brands, when they are all based in the same place, with the same team and management. Recognition of this model - share a badge.
 ### Dark kitchens 
 * Want flexibility to move and trade where/when demand is high - using different premises to prepare food. 'Place-based ratings don't work in this context'
-### Unregistered businesses 
 
-Customer needs
+
+***
+
+
+## Customer needs
 Previous research had focused on customers. We have summarised user needs and pain points below (from FLUXX discovery report, JustEat's FSA Ratings Go Online report and FHRS Online Display in Wales
 Research report ) are:
 
