@@ -28,8 +28,9 @@
 - [Service users](Service-users) 
 
 **Future service design** 
-- [Future service blueprint](Future-service-blueprint)
+
 - [Digital badge designs](Digital-badge-designs)
+- [Future service policy blueprint](Future-service-policy-blueprint)
 - [Technology recommendations](Technology-recommendations)
 - [Recommendations](Recommendations)
 - [Moving to Alpha](Moving-to-alpha)
