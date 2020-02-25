@@ -46,7 +46,7 @@ Current system flaws will be highlighted:
 * Clean up data and enforce a level of governance to ensure ongoing data quality
 * Improve search
 * Define the minimum data that defines a ‘food business’ e.g. Location, name, owner etc
-* **Define what elements can be changed and the business is still the same vs need to be re-registered?**
+* Define what elements can be changed and the business is still the same vs need to be re-registered
 
 ## Tracking and enforcement
 * How to track where badges are being displayed?
