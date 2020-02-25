@@ -14,7 +14,7 @@ This discovery goal is to inform the next phase of the Digital Badges service. T
 - **Technology and data**: Identification of **technical requirements** including API integration and how badges are kept current (such as a technical model and high-level requirements in the form of epic user stories)
 - **Implementation**: Identification of service requirements for implementation such as **technical support and guidance** for businesses implementing digital badges.  
 
-## Service
+## Service overview
 
 The Food Hygiene Rating Scheme (FHRS) helps consumers in England, Wales and Northern Ireland choose where to eat out or shop for food by giving them clear information about the businesses’ hygiene standards.
 
