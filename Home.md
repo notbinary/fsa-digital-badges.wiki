@@ -32,25 +32,19 @@ The policies that govern the service are all in place to maintain the safety and
 
 [Insert a brief overview of the users of the service]
 
-[Read more...](Insights)
+[Read more...](User-needs)
 
-## Operations
+## Digital badge designs
 
 [Insert a brief overview of how the service operates]
 
-[Read more...](Volumes-&-metrics)
+[Read more...](Digital-badge-designs)
 
-## Technology
+## Technology and data
 
 [Insert a brief overview of the technology that the service uses]
 
-[Read more...](Technology-overview)
-
-## Data
-
-[Insert a brief overview of the data that the service manages and uses]
-
-[Read more...](Data-assets)
+[Read more...](Technology-and -data)
 
 ## Recommendations
 
