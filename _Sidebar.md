@@ -24,8 +24,8 @@
 - [Service experience blueprint](Service-experience-blueprint)
 
 **What we learned** 
-- [User needs](User-needs)
 - [Service users](Service-users) 
+- [User needs](User-needs)
 
 **Future service design** 
 
