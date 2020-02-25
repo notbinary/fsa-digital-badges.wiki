@@ -20,5 +20,6 @@ This discovery goal is to inform the next phase of the Digital Badges project. T
 
 We hypothesise that: 
 
-- That there will limited technical ability 
-- Consumers want to see the full FHRS badge at the point of choice
+- That there will limited technical ability and that guidelines for use of digital badges will be required
+- Technical implementation will be limited by the data
+- Current local authority inspection process will need to be improved for the digital to work
