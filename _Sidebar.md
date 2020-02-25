@@ -1,7 +1,7 @@
 **Project**
 
 - [Home](Home)
-- [Methodology](Methodology)
+- [Notbinary methodology](notbinary-methodology)
 - [Principles](Principles)
 - [Team](Team)
 - [Working open](Working-open)
