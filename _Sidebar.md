@@ -10,12 +10,15 @@
 - [Show & tells](Show-&-tells)
 - [Retrospectives](Retrospectives)
 
-**Discovery**
+**Discovery background**
 - [Problem statement, hypothesis & goals](Problem-statement,-hypothesis-&-goals)
+- [Service Assessment](Service-Assessment)
+
+What we learned 
 - [Insights](Insights) 
 - [Recommendations](Recommendations)
 - [Moving to Alpha](Moving-to-alpha)
-- [Service Assessment](Service-Assessment)
+
 
 **Service**
 
