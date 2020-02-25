@@ -4,6 +4,9 @@ A retrospective is a ceremony held by an agile team at the end of each sprint to
 
 [FunRetro](https://funretro.io/) is a great tool for disbursed teams.
 
+## Sprint 0 (27/01/20)
+* No retro
+
 ## Sprint 1 (29/01/20 - 05/02/20)
 
 ### Went well
@@ -23,7 +26,7 @@ A retrospective is a ceremony held by an agile team at the end of each sprint to
 ### Actions
 * Xose to book rooms with better internet connection, eg. not Room 2 
 
-## Sprint 2 (05/02/20 - )
+## Sprint 2 (05/02/20 - 12/02/20)
 
 ### Went well
 
@@ -31,7 +34,7 @@ A retrospective is a ceremony held by an agile team at the end of each sprint to
 
 ### Actions
 
-## Sprint 3 (DD/MM/YY - DD/MM/YY)
+## Sprint 3 (12/02/20 - 19/02/20)
 
 ### Went well
 
@@ -39,7 +42,7 @@ A retrospective is a ceremony held by an agile team at the end of each sprint to
 
 ### Actions
 
-## Sprint 4 (DD/MM/YY - DD/MM/YY)
+## Sprint 4 (19/02/20 - 26/02/20)
 
 ### Went well
 
@@ -47,10 +50,3 @@ A retrospective is a ceremony held by an agile team at the end of each sprint to
 
 ### Actions
 
-## Sprint 5 (DD/MM/YY - DD/MM/YY)
-
-### Went well
-
-### To improve
-
-### Actions
