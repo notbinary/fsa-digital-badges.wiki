@@ -23,17 +23,18 @@
 - [Service experience blueprint](Service-experience-blueprint)
 
 **What we learned** 
-
 - [Recommendations](Recommendations)
 - [Moving to Alpha](Moving-to-alpha)
 
 **Future service design** 
 - [User needs](User-needs)
 - [Service users](Service-users) 
-
 - [Digital badge designs](Digital-badge-designs)
-- Future service blueprint 
+
+- [Future service blueprint](Future-service-blueprint)
+
 - Service recommendations
+
 
 **How to guides**
 - [Markdown cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
@@ -45,7 +46,6 @@
 
 REMOVE AND DELETE???
 
-- [Governance overview](Governance-overview)
 - [Mission, vision & goals](Mission,-vision-&-goals)
 - [Service pain & opportunities](Service-pain-&-opportunities)
 - [Technology overview](Technology-overview)
