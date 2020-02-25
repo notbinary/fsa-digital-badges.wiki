@@ -42,15 +42,7 @@
 **Tools**
 - [Upload an image or file](https://fsa-digital-badges.herokuapp.com/)
 
-REMOVE AND DELETE???
 
-
-
-- [Volumes & metrics](Volumes-&-metrics)
-- [Service process](Service-process)
-- [Service capabilities](Service-capabilities)
-- [Operations pain & opportunities](Operations-pain-&-opportunities)
-- [User personas & segments](User-personas-&-segments)
 
 
 
