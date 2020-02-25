@@ -26,6 +26,7 @@
 **What we learned** 
 - [Service users](Service-users) 
 - [User needs](User-needs)
+- [Challenges and insights](Challenges-and-insights)
 
 **Future service design** 
 
