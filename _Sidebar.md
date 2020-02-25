@@ -43,13 +43,7 @@
 
 REMOVE AND DELETE???
 
-- [Mission, vision & goals](Mission,-vision-&-goals)
-- [Service pain & opportunities](Service-pain-&-opportunities)
 
-- [Technology assets](Technology-assets)
-- [Common components](Common-components)
-- [Data assets](Data-assets)
-- [Data flow](Data-flow)
 - [Data privacy](Data-privacy)
 - [Volumes & metrics](Volumes-&-metrics)
 - [Service process](Service-process)
