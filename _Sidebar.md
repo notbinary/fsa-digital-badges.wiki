@@ -15,11 +15,6 @@
 - [Retrospectives](Retrospectives)
 - [Service Assessment](Service-Assessment)
 
-**What we learned** 
-- [Insights](Insights) 
-- [Recommendations](Recommendations)
-- [Moving to Alpha](Moving-to-alpha)
-
 **Current service**
 
 - [Service overview](Service-overview)
@@ -28,37 +23,18 @@
 - [Policy overview](Policy-overview)
 - [Service experience blueprint](Service-experience-blueprint)
 
-**Design** 
-- [Digital badge designs](Digital-badge-designs)
-- [User personas & segments](User-personas-&-segments)
+**What we learned** 
+- [Insights](Insights) 
+- [Recommendations](Recommendations)
+- [Moving to Alpha](Moving-to-alpha)
+
+**Future service design** 
 - [User needs](User-needs)
-- [User journey map](User-journey-map)
+- [User personas & segments](User-personas-&-segments)
+- [Digital badge designs](Digital-badge-designs)
+- Future service blueprint 
+- Service recommendations
 
-**Policy**
-- User need
-- Current challenges 
-- Policy detail
-- Policy recommendations
-
-
-**Technology and data**
-
-- Data quality and governance
-- Tracking and enforcement
-- Technology and data recommendations 
-
-- [Technology overview](Technology-overview)
-- [Technology assets](Technology-assets)
-- [Common components](Common-components)
-- [Data assets](Data-assets)
-- [Data flow](Data-flow)
-- [Data privacy](Data-privacy)
-
-
-**Implementation**
-
-- Communication plan
-- Enforcement
 
 **How to guides**
 
@@ -78,6 +54,13 @@ DELETE
 - [Governance overview](Governance-overview)
 - [Mission, vision & goals](Mission,-vision-&-goals)
 - [Service pain & opportunities](Service-pain-&-opportunities)
+
+- [Technology overview](Technology-overview)
+- [Technology assets](Technology-assets)
+- [Common components](Common-components)
+- [Data assets](Data-assets)
+- [Data flow](Data-flow)
+- [Data privacy](Data-privacy)
 
 
 
