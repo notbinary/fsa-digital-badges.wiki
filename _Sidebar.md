@@ -16,7 +16,6 @@
 - [Service Assessment](Service-Assessment)
 
 **Current service**
-
 - [Service overview](Service-overview)
 - [Service context](Service-context)
 - [Legislation overview](Legislation-overview)
@@ -35,37 +34,25 @@
 - Future service blueprint 
 - Service recommendations
 
-
 **How to guides**
-
 - [Markdown cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 - [How to clone this wiki](How-to-clone-this-wiki)
 - [How to insert a picture or file](How-to-insert-a-picture-or-file)
 
 **Tools**
-
 - [Upload an image or file](https://fsa-digital-badges.herokuapp.com/)
 
-REMOVE???
+REMOVE AND DELETE???
 
-
-**Policy & legislation**
-DELETE
 - [Governance overview](Governance-overview)
 - [Mission, vision & goals](Mission,-vision-&-goals)
 - [Service pain & opportunities](Service-pain-&-opportunities)
-
 - [Technology overview](Technology-overview)
 - [Technology assets](Technology-assets)
 - [Common components](Common-components)
 - [Data assets](Data-assets)
 - [Data flow](Data-flow)
 - [Data privacy](Data-privacy)
-
-
-
-**Operations**
-
 - [Volumes & metrics](Volumes-&-metrics)
 - [Service process](Service-process)
 - [Service capabilities](Service-capabilities)
