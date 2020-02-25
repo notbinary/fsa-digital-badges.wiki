@@ -31,7 +31,7 @@
 
 - [Digital badge designs](Digital-badge-designs)
 - [Future service policy blueprint](Future-service-policy-blueprint)
-- [Technology recommendations](Technology-recommendations)
+- [Technology and data](Technology-and-data)
 - [Recommendations](Recommendations)
 - [Moving to Alpha](Moving-to-alpha)
 
