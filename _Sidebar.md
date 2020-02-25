@@ -20,7 +20,7 @@
 - [Recommendations](Recommendations)
 - [Moving to Alpha](Moving-to-alpha)
 
-**Service**
+**Current service**
 
 - [Service overview](Service-overview)
 - [Service context](Service-context)
