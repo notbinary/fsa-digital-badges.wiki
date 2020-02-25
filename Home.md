@@ -16,7 +16,7 @@ This discovery goal is to inform the next phase of the Digital Badges service. T
 
 ## Service
 
-[Insert a brief overview of the service]
+The Food Hygiene Rating Scheme (FHRS) helps consumers in England, Wales and Northern Ireland choose where to eat out or shop for food by giving them clear information about the businesses’ hygiene standards.
 
 [Read more...](Service-overview)
 
