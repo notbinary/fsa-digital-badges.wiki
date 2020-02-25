@@ -28,11 +28,11 @@ The policies that govern the service are all in place to maintain the safety and
 
 [Read more...](Legislation-overview)
 
-## Users
+## Insights
 
 [Insert a brief overview of the users of the service]
 
-[Read more...](User-personas-&-segments)
+[Read more...](Insights)
 
 ## Operations
 
