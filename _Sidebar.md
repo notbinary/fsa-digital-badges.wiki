@@ -35,12 +35,17 @@
 - [User journey map](User-journey-map)
 
 **Policy**
-- Users
+- User need
 - Current challenges 
-- Recommendations
+- Policy detail
+- Policy recommendations
 
 
 **Technology and data**
+
+- Data quality and governance
+- Tracking and enforcement
+- Technology and data recommendations 
 
 - [Technology overview](Technology-overview)
 - [Technology assets](Technology-assets)
