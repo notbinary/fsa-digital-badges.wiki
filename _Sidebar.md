@@ -23,13 +23,14 @@
 - [Service experience blueprint](Service-experience-blueprint)
 
 **What we learned** 
-- [Service users ](Service-users) 
+
 - [Recommendations](Recommendations)
 - [Moving to Alpha](Moving-to-alpha)
 
 **Future service design** 
 - [User needs](User-needs)
-- [User personas & segments](User-personas-&-segments)
+- [Service users](Service-users) 
+
 - [Digital badge designs](Digital-badge-designs)
 - Future service blueprint 
 - Service recommendations
@@ -57,7 +58,7 @@ REMOVE AND DELETE???
 - [Service process](Service-process)
 - [Service capabilities](Service-capabilities)
 - [Operations pain & opportunities](Operations-pain-&-opportunities)
-
+- [User personas & segments](User-personas-&-segments)
 
 
 
