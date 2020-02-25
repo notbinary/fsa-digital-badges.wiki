@@ -12,6 +12,7 @@
 
 **Discovery background**
 - [Problem statement, hypothesis & goals](Problem-statement,-hypothesis-&-goals)
+- [Method](Method) 
 - [Service Assessment](Service-Assessment)
 
 What we learned 
@@ -19,20 +20,13 @@ What we learned
 - [Recommendations](Recommendations)
 - [Moving to Alpha](Moving-to-alpha)
 
-
 **Service**
 
 - [Service overview](Service-overview)
 - [Service context](Service-context)
-- [Governance overview](Governance-overview)
-- [Mission, vision & goals](Mission,-vision-&-goals)
-- [Service experience blueprint](Service-experience-blueprint)
-- [Service pain & opportunities](Service-pain-&-opportunities)
-
-**Policy & legislation**
-
 - [Legislation overview](Legislation-overview)
 - [Policy overview](Policy-overview)
+- [Service experience blueprint](Service-experience-blueprint)
 
 **Design** 
 - [Digital badge designs](Digital-badge-designs)
@@ -40,12 +34,10 @@ What we learned
 - [User needs](User-needs)
 - [User journey map](User-journey-map)
 
-
-
 **Policy**
-- Timeframe 
-- FHRS badge issue 
-- Local authority process
+- Users
+- Current challenges 
+- Recommendations
 
 
 **Technology and data**
@@ -63,7 +55,6 @@ What we learned
 - Communication plan
 - Enforcement
 
-
 **How to guides**
 
 - [Markdown cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
@@ -77,6 +68,11 @@ What we learned
 REMOVE???
 
 
+**Policy & legislation**
+DELETE
+- [Governance overview](Governance-overview)
+- [Mission, vision & goals](Mission,-vision-&-goals)
+- [Service pain & opportunities](Service-pain-&-opportunities)
 
 
 
