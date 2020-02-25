@@ -12,7 +12,7 @@
 
 **Discovery**
 - [Problem statement, hypothesis & goals](Problem-statement,-hypothesis-&-goals)
-- [Findings](Findings) 
+- [Insights](Insights) 
 - [Recommendations](Recommendations)
 - [Moving to Alpha](Moving-to-alpha)
 - [Service Assessment](Service-Assessment)
