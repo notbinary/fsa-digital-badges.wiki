@@ -22,7 +22,7 @@ We focused initially on:
 * Aggregators – Just Eat etc but also Trivago, Book a table etc
 * Business to business – Manufacturers/Processors/Distributors/Transporters
 
-However the food business industry is incredibly diverse, and in this context the structure and operating models of the organisation had more impact on how they would engage and use the service.
+**However** the food business industry is incredibly diverse, and in this context the structure and operating models of the organisation had more impact on how they would engage and use the service.
 
 We have identified the following operating models (there are doubt other operating models we've not yet identified):
 * Owner/operator (single owner run businesses)
