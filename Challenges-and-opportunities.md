@@ -59,7 +59,9 @@ Current system flaws will be highlighted:
 * Realtime updated scores 
 * Anti-hacking - Carbs???
 
-### Onboarding and support
+## Onboarding and support
+
+### Challenges
 * How will bug reporting/patches/updates be managed?
 * User capability/need levels differ
 * Who will deliver support?
