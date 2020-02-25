@@ -30,9 +30,9 @@ We have identified the following operating models (there are doubt other operati
 * Group - multiple sites, multiple brands, one head office (shared payroll)
 * Franchise/managed partnerships - Owning body overseeing multiple operators with a single brand (centrally managed web team)
 * Leased/Tenanted - Owning body overseeing multiple single site owner/operators
-* Aggregators 
-* Virtual brands
-* Dark kitchens
+* Aggregators - web platforms representing multiple businesses/brands
+* Virtual brands - food business brands which customers only order from online but are operated from an existing food business (same team, kitchen and management, but a different, online only, menu)
+* Dark kitchens, also known as virtual kitchens, cloud kitchens, ghost kitchens or delivery-only restaurants -  these kitchens sell meals exclusively through delivery, often operating in temporary kitchens or using kitchen spaces within other businesses (for example using unused hotel kitchen spaces)
 * Unregistered businesses - such as facebook marketplace seller
 
 
