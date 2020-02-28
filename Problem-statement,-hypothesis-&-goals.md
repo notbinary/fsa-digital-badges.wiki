@@ -16,14 +16,8 @@ This discovery goal is to inform the next phase of the Digital Badges project. T
 * Technology and data: Identification of technical requirements including API integration and how badges are kept current (such as a technical model and high-level requirements in the form of epic user stories)
 * Implementation: Identification of service requirements for implementation such as technical support and guidance for businesses implementing digital badges.
 
-## Our Hypothesis
+## Hypothesis
 
-We hypothesise that: 
+That FHRS digital badges can be implemented if online display is be made mandatory in Wales and Northern Ireland. 
 
-- That there will limited technical ability and that guidelines for use of digital badges will be required
-- Technical implementation will be limited by the data
-- Current local authority inspection process will need to be improved for the digital to work
-- There will be limited local authority resource for support
-- Social media presence is still going to be a challenge to track as these are native platforms with little in the way of custom code editing
-- Consumers will need communications and awareness to understand the ratings against other information on FBO's websites when making decisions
-- Consumer point of decision is difficult to determine across the full scope of FBOs. 
+Given that a set of digital tools are made available to users. 
