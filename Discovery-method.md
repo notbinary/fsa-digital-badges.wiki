@@ -13,39 +13,41 @@ The FSA further makes uses of a two part discovery methodology.
 
 ## Engagement
 
-### Within the FSA
+The discovery team engaged in insight sessions with many key stakeholder and users from the FSA, Food bodies and food businesses. Each insight session was in the form of 1 hour interviews. 
+
+### The FSA
 The discovery team engagement and held man research sessions with internal FSA staff or teams:  
 
-* Policy - England
-* Policy - Wales
-* Policy - Northern Ireland
-* Brand team
-* Comms team
-* IT 
-* Aggregators project
-* RAFB team
-* Online detection
-* AI enforement
+1. Policy - England
+2. Policy - Wales
+3. Policy - Northern Ireland
+4. Brand team
+5. Comms team
+6. IT 
+7. Aggregators project
+8. RAFB team
+9. Online detection
+10. AI enforcement
 
-### Food businesses we engaged with 
+### Food businesses 
 
 Including people we were unable to meet with in the time frame 
 
-Business | Role | Agreed to meet | Outcome 
+Number |Business | Role | Agreed to meet | Outcome 
 --- | --- | --- | --- 
-Casual Dining Group | Risk & Compliance Director | Yes | 1 hr meeting 
-The Restaurant Group plc | Head of Technical and Safety | Yes | 1 hr meeting  
-Punch Pubs & Co| Head of Food | Yes | 1 hr meeting  
-UK Hospitality | Chair of food experts group & Chairman FHR steering group | Yes | 1 hr meeting  
-Zero2Five - Cardiff Metropolitan University | Research Fellow at Zero2Five | Yes | 1 hr meeting 
-Uber Eats | Senior Associate, Public Policy & Restaurant Operations | Yes | 1 hr meeting 
-Welsh Government | Head of Healthy and Active Branch | Yes | Unable to arrange time - remain interested
-Holiday Inn Express | General Manager | Yes | Unable to arrange time - remain interested 
-Empire Hotel | Hotel Owner | Yes | Unable to arrange time - remain interested 
-Just Eat | Head of Restaurant Management | Yes | Unable to arrange time - remain interested
-Nandos | Head of Safety and Quality Assurance | Yes | Unable to arrange time - remain interested
-Deliveroo | Director of Public Affairs | Initial response, no further progress | ---
-Rarebits | --- | No response | ---
-Holiday Inn | --- | No response | ---
-St Brides Spa Hotel | --- | No response | ---
+1 |Casual Dining Group | Risk & Compliance Director | Yes | 1 hr meeting 
+2 |The Restaurant Group plc | Head of Technical and Safety | Yes | 1 hr meeting  
+3 |Punch Pubs & Co| Head of Food | Yes | 1 hr meeting  
+4 |UK Hospitality | Chair of food experts group & Chairman FHR steering group | Yes | 1 hr meeting  
+5 |Zero2Five - Cardiff Metropolitan University | Research Fellow at Zero2Five | Yes | 1 hr meeting 
+6 |Uber Eats | Senior Associate, Public Policy & Restaurant Operations | Yes | 1 hr meeting 
+7 |Welsh Government | Head of Healthy and Active Branch | Yes | Unable to arrange time - remain interested
+8 |Holiday Inn Express | General Manager | Yes | Unable to arrange time - remain interested 
+9 |Empire Hotel | Hotel Owner | Yes | Unable to arrange time - remain interested 
+10 |Just Eat | Head of Restaurant Management | Yes | Unable to arrange time - remain interested
+11 |Nandos | Head of Safety and Quality Assurance | Yes | Unable to arrange time - remain interested
+12 |Deliveroo | Director of Public Affairs | Initial response, no further progress | ---
+13 |Rarebits | --- | No response | ---
+14 |Holiday Inn | --- | No response | ---
+15 |St Brides Spa Hotel | --- | No response | ---
 
