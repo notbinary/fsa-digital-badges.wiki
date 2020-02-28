@@ -12,14 +12,15 @@ Punch Pubs & Co| Head of Food | Yes | 1 hr meeting
 UK Hospitality | Chair of food experts group & Chairman FHR steering group | Yes | 1 hr meeting  
 Zero2Five - Cardiff Metropolitan University | Research Fellow at Zero2Five | Yes | 1 hr meeting 
 Uber Eats | Senior Associate, Public Policy & Restaurant Operations | Yes | 1 hr meeting 
-Welsh Government | --- | Yes | Unable to arrange time - remain interested
-Holiday Inn Express | --- | Yes | Unable to arrange time - remain interested 
-Empire Hotel | --- | Yes | Unable to arrange time - remain interested 
+Welsh Government | Head of Healthy and Active Branch | Yes | Unable to arrange time - remain interested
+Holiday Inn Express | General Manager | Yes | Unable to arrange time - remain interested 
+Empire Hotel | Hotel Owner | Yes | Unable to arrange time - remain interested 
 Just Eat | Head of Restaurant Management | Yes | Unable to arrange time - remain interested
 Nandos | Head of Safety and Quality Assurance | Yes | Unable to arrange time - remain interested
+Deliveroo | Director of Public Affairs | Initial response, no further progress | ---
 Rarebits | --- | No response | ---
 Holiday Inn | --- | No response | ---
-Deliveroo | --- | No response | ---
+St Brides Spa Hotel | --- | No response | ---
 
 The FSA uses a two part discovery methodology. 
 
