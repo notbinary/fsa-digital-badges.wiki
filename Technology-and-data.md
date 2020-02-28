@@ -15,4 +15,4 @@
 
 ### Automation
 
-![Uploaded file](uploads/Service_blueprints_2.pdf)
+![Uploaded file](uploads/Service_blueprints_2.jpg)
