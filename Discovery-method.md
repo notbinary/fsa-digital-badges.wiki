@@ -1,15 +1,33 @@
 
 ## GDS delivery methodology 
 
-## FSA discovery methodology
-Method - the way worked - who we spoke to, both internal and external 
+The FSA follows the GDS agile delivery phases. 
 
-The FSA uses a two part discovery methodology. 
+![Uploaded file](uploads/GDS_method.png)
+
+## FSA discovery methodology
+
+The FSA further makes uses of a two part discovery methodology. 
 
 ![Uploaded file](uploads/two_phase_disco.png)
 
+## Engagement
 
-## Food businesses we engaged with 
+### Within the FSA
+The discovery team engagement and held man research sessions with internal FSA staff or teams:  
+
+* Policy - England
+* Policy - Wales
+* Policy - Northern Ireland
+* Brand team
+* Comms team
+* IT 
+* Aggregators project
+* RAFB team
+* Online detection
+* AI enforement
+
+### Food businesses we engaged with 
 
 Including people we were unable to meet with in the time frame 
 
