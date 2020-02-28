@@ -9,14 +9,14 @@ Business | Role | Agreed to meet | Outcome
 Casual Dining Group | Risk & Compliance Director | Yes | 1 hr meeting 
 The Restaurant Group plc | Head of Technical and Safety | Yes | 1 hr meeting  
 Punch Pubs & Co| Head of Food | Yes | 1 hr meeting  
-UK Hospitality | --- | Yes | 1 hr meeting  
-Zero2Five - Cardiff Met Uni | --- | Yes | 1 hr meeting 
-Uber Eats | --- | Yes | 1 hr meeting 
+UK Hospitality | Chair of food experts group & Chairman FHR steering group | Yes | 1 hr meeting  
+Zero2Five - Cardiff Metropolitan University | Research Fellow at Zero2Five | Yes | 1 hr meeting 
+Uber Eats | Senior Associate, Public Policy & Restaurant Operations | Yes | 1 hr meeting 
 Welsh Government | --- | Yes | Unable to arrange time - remain interested
 Holiday Inn Express | --- | Yes | Unable to arrange time - remain interested 
 Empire Hotel | --- | Yes | Unable to arrange time - remain interested 
-Just Eat | --- | Yes | Unable to arrange time - remain interested
-Nandos | --- | Yes | Unable to arrange time - remain interested
+Just Eat | Head of Restaurant Management | Yes | Unable to arrange time - remain interested
+Nandos | Head of Safety and Quality Assurance | Yes | Unable to arrange time - remain interested
 Rarebits | --- | No response | ---
 Holiday Inn | --- | No response | ---
 Deliveroo | --- | No response | ---
