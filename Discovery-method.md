@@ -34,6 +34,7 @@ The discovery team engagement and held man research sessions with internal FSA s
 Including people we were unable to meet with in the time frame 
 
 Number | Business | Role | Agreed to meet | Outcome 
+
 --- | --- | --- | --- 
 
 1 | Casual Dining Group | Risk & Compliance Director | Yes | 1 hr meeting 
