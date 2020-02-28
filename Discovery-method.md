@@ -51,8 +51,19 @@ Number | Business | Role | Agreed to meet | Outcome
 14 | Holiday Inn | --- | No response | ---
 15 | St Brides Spa Hotel | --- | No response | ---
 
-### Surveys
+## Surveys
 Business - feedback, brand, onboarding, placement etc
 Internal - brand
 
-### Polling with Local Authorities
+## Polling with Local Authorities
+
+We attended and presented at local authority workshop during which undertook some polling. 
+
+**Question 1**
+![Uploaded file](uploads/Screenshot_2020-02-28_at_15.08.01.png)
+
+**Question 2 **
+![Uploaded file](uploads/Screenshot_2020-02-28_at_15.09.22.png)
+
+**Question 3 **
+![Uploaded file](uploads/Screenshot_2020-02-28_at_15.09.30.png)
