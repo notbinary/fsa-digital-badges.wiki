@@ -33,17 +33,17 @@ The discovery team engagement and held man research sessions with internal FSA s
 
 Including people we were unable to meet with in the time frame 
 
-Number | Business | Role | Agreed to meet | Outcome 
---- | --- | --- | --- 
-1 | Casual Dining Group | Risk & Compliance Director | Yes | 1 hr meeting 
-2 | The Restaurant Group plc | Head of Technical and Safety | Yes | 1 hr meeting  
-3 | Punch Pubs & Co| Head of Food | Yes | 1 hr meeting  
-4 | UK Hospitality | Chair of food experts group & Chairman FHR steering group | Yes | 1 hr meeting  
-5 | Zero2Five - Cardiff Metropolitan University | Research Fellow at Zero2Five | Yes | 1 hr meeting 
-6 | Uber Eats | Senior Associate, Public Policy & Restaurant Operations | Yes | 1 hr meeting 
+Number | Business | Role | Agreed to meet | Outcome
+--- | --- | --- | ---
+1 | Casual Dining Group | Risk & Compliance Director | Yes | 1 hr meeting
+2 | The Restaurant Group plc | Head of Technical and Safety | Yes | 1 hr meeting 
+3 | Punch Pubs & Co| Head of Food | Yes | 1 hr meeting
+4 | UK Hospitality | Chair of food experts group & Chairman FHR steering group | Yes | 1 hr meeting
+5 | Zero2Five - Cardiff Metropolitan University | Research Fellow at Zero2Five | Yes | 1 hr meeting
+6 | Uber Eats | Senior Associate, Public Policy & Restaurant Operations | Yes | 1 hr meeting
 7 | Welsh Government | Head of Healthy and Active Branch | Yes | Unable to arrange time - remain interested
-8 | Holiday Inn Express | General Manager | Yes | Unable to arrange time - remain interested 
-9 | Empire Hotel | Hotel Owner | Yes | Unable to arrange time - remain interested 
+8 | Holiday Inn Express | General Manager | Yes | Unable to arrange time - remain interested
+9 | Empire Hotel | Hotel Owner | Yes | Unable to arrange time - remain interested
 10 | Just Eat | Head of Restaurant Management | Yes | Unable to arrange time - remain interested
 11 | Nandos | Head of Safety and Quality Assurance | Yes | Unable to arrange time - remain interested
 12 | Deliveroo | Director of Public Affairs | Initial response, no further progress | ---
