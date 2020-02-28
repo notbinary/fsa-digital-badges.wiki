@@ -7,7 +7,7 @@
 - [Working open](Working-open)
 
 **Discovery**
-- [Problem statement, hypothesis & goals](Problem-statement,-hypothesis-&-goals)
+- [Background, problem statement, goals & hypothesis](Background,-problem-statement,-goals-&-hypothesis)
 - [Discovery method](Discovery-method) 
 - [Timeline & ceremonies](Timeline-&-ceremonies)
 - [Week notes](https://github.com/notbinary/fsa-weeknotes/wiki#digital-badges)
