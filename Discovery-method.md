@@ -7,7 +7,7 @@ The FSA follows the GDS agile delivery phases.
 
 ## FSA discovery methodology
 
-The FSA further makes uses of a two part discovery methodology. 
+The FSA further makes uses of a two part discovery methodology. This discovery covered part 2 due to previous work already undertaken by the FSA.
 
 ![Uploaded file](uploads/two_phase_disco.png)
 
