@@ -23,3 +23,7 @@ We hypothesise that:
 - That there will limited technical ability and that guidelines for use of digital badges will be required
 - Technical implementation will be limited by the data
 - Current local authority inspection process will need to be improved for the digital to work
+- There will be limited local authority resource for support
+- Social media presence is still going to be a challenge to track as these are native platforms with little in the way of custom code editing
+- Consumers will need communications and awareness to understand the ratings against other information on FBO's websites when making decisions
+- Consumer point of decision is difficult to determine across the full scope of FBOs. 
