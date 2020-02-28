@@ -1,6 +1,15 @@
 
+## GDS delivery methodology 
 
+## FSA discovery methodology
 Method - the way worked - who we spoke to, both internal and external 
+
+The FSA uses a two part discovery methodology. 
+
+![Uploaded file](uploads/two_phase_disco.png)
+
+
+## Food businesses we engaged with 
 
 Including people we were unable to meet with in the time frame 
 
@@ -22,6 +31,3 @@ Rarebits | --- | No response | ---
 Holiday Inn | --- | No response | ---
 St Brides Spa Hotel | --- | No response | ---
 
-The FSA uses a two part discovery methodology. 
-
-![Uploaded file](uploads/two_phase_disco.png)
