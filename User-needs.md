@@ -8,6 +8,7 @@
 * Search and filter of data is effective allow bulk downloads 
 * Fair warning before policy is introduced, so they know what is coming
 * Consistency of experience with Local Authorities - examples include: timeliness of service, receiving all ratings at head offices for group businesses
+* A clear understanding of who is going to enforce digital display and a line of communication for support
 
 ## Business Pain points
 Businesses often follow lots of other guidelines and internal audits. For them FHRS is only one part of this, but will be the one that is visible
