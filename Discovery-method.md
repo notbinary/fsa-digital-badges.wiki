@@ -51,3 +51,8 @@ Number | Business | Role | Agreed to meet | Outcome
 14 | Holiday Inn | --- | No response | ---
 15 | St Brides Spa Hotel | --- | No response | ---
 
+### Surveys
+Business - feedback, brand, onboarding, placement etc
+Internal - brand
+
+### Polling with Local Authorities
