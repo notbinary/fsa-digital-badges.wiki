@@ -1,3 +1,10 @@
+## Management
+
+### New business registration
+
+### Legacy database migration and reconciliation
+
+
 ## Asset delivery
 
 ### Unique identifiers
@@ -8,8 +15,3 @@
 
 ### Automation
 
-## Management
-
-### New business registration
-
-### Legacy database migration and reconciliation
