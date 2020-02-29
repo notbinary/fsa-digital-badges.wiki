@@ -10,7 +10,7 @@ This means:
 
 This activity can inform the priorities for an extended alpha development phase, which typically runs over 8-10 weeks, and is more collaborative and hands-on than Discovery.  
 
-Who's involved?
+## Who's involved?
 
 * Core team (including analysis, design and development): day-to-day delivery
 * FHRS policy team members: for testing, feedback and continued input
