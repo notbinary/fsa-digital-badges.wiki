@@ -34,7 +34,7 @@
 - [Future service map](Future-service-map)
 - [Technology and data](Technology-and-data)
 - [Recommendations](Recommendations)
-- [Moving to Alpha](Moving-to-alpha)
+- [After discovery](After-discovery)
 
 **How to guides**
 - [Markdown cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
