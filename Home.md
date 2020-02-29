@@ -50,6 +50,6 @@ The policies that govern the service are all in place to maintain the safety and
 
 ## Recommendations
 
-[Insert a brief overview of the recommended next steps as a result of the discovery]
+Our recommendations focus on the need to clean the FHRS data, review and look for efficiencies in the FHRS inspection process, as well as prototype and test a suite of badges that are attractive to use and with guidelines of how to use them. 
 
 [Read more...](Recommendations)
