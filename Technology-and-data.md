@@ -21,9 +21,22 @@
 * Automated communications to businesses who fail to update information 
 * Automated list export and notification of businesses who do not respond after a set period (90 days) for FSA to follow up with Local Authorities for face-to-face contact with such businesses to verify if still trading  
 
+### Unique identifiers
+* Unique identifiers (UIDs) being added to FSA database is key to tracking and managing the use of digital FHRS badges
+* UIDs allow the FSA to add tracking code to badges and also allow tamper-proofing of the badges for businesses seeking to participate
+* A simple numerical value being associated with a registered food business is recommended, potentially using both a serial number, business type code and parameter in addition to a location and authority code. For example:
+  * A takeaway service as part of a chain operating in London could be as follows: 
+    **[Takeaway code] + [Nandos registration number] + [Local authority identifier] + [Country code]**
+
+### Authentication
+
+### Governance
+
+### Automation
+
 ## Asset delivery
 * Creation of online guides for implementation, using video and interactive screen graphics
-* Allow businesses to logon, to retrieve their digital assets (see below authentication)
+* Allow businesses to logon, to retrieve their digital assets (see above authentication)
 * Supply a set of parent badge designs, with multiple options for implementation within each:
   * English / Welsh / Bilingual options
   * Design choices based on business preference
@@ -37,11 +50,5 @@
 **Service map for asset delivery:**
 ![Uploaded file](uploads/Service_blueprints_-_Copy_of_Technical_39concept39.jpg)
 
-### Unique identifiers
 
-### Authentication
-
-### Governance
-
-### Automation
 
