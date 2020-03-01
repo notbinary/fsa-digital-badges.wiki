@@ -31,7 +31,8 @@
 * Initially, server caching should likely be avoided and traffic monitored as uptake increases
 * Once traffic levels, and therefore resource demand, can be observed and forecasted for ongoing use, this will inform the need for any additional server features and measures
 * Recommended solution is to use a CDN to cache server requests for the badges, this is further enabled by a clean URL design 
-* A serverless design would be the recommended architecture here 
+* A serverless design would be the recommended architecture here:
+![Uploaded file](uploads/1_x_v5NRC3TTMt1MaYl1gMUg.jpeg)
 
 ### Unique identifiers
 
