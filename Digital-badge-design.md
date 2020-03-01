@@ -59,6 +59,10 @@ The learning curve of consumers will change over time, some learnings could be t
 * Challenges to this are these methods disrupt the user's journey and ultimately damages the conversion rate of businesses until consumers intrinsically look for ratings as part of their journey as opposed to disruptive notices
 * Spearheading larger reaching businesses such as aggregators, to use ratings as part of their taxonomy (such as in filters or search features) would widen the awareness of consumers without disrupting their journey and harming conversion rates
 * At very least, businesses can add a basic URL link to their site, which is accessible and takes a user to the FSA website, negating the need for responsive design assets and implementation
+* Option for businesses to include business name as an extra precautionary measure to tamper-proofing the badges:
+
+![Uploaded file](uploads/Screenshot_2020-03-01_13.36.55.png)
+
 
 
 ## Stakeholder brand survey response
