@@ -61,7 +61,7 @@ The learning curve of consumers will change over time, some learnings could be t
 * At very least, businesses can add a basic URL link to their site, which is accessible and takes a user to the FSA website, negating the need for responsive design assets and implementation
 * Potential to include business name as an extra precautionary measure to tamper-proofing the badges:
 
-![Uploaded file](uploads/Screenshot_2020-03-01_13.36.55.png)
+![Uploaded file](uploads/Screenshot_2020-03-01_13.39.20.png)
 
 
 
