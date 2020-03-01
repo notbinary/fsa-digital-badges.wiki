@@ -63,8 +63,3 @@ The learning curve of consumers will change over time, some learnings could be t
 
 ![Uploaded file](uploads/Screenshot_2020-03-01_13.39.20.png)
 
-
-
-## Stakeholder brand survey response
-
-## Businesses design survey response - *awaiting results*
