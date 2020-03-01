@@ -56,7 +56,7 @@
 
 ## Governance
 
-Retrieving assets could pose a risk for businesses looking to tamper with or steal highly rated badges for their own use. One way of dealing with this is to put business names into the badges as an option for use, however the badge sizes will increase and only some businesses would choose to use these (promote use over enforcement). Another way to deal with it is to provide the businesses an extra layer of security when requesting assets using 2 factor Authentication in combination with unique referrer headers shown on the front end.
+Retrieving assets could pose a risk for businesses looking to tamper with or steal highly rated badges for their own use. One way of dealing with this is to put business names into the badges as an option for use, however the badge sizes will increase and only some businesses would choose to use these (promote use over enforcement). Another way to deal with it is to provide the businesses an extra layer of security when requesting assets using 2 factor Authentication in combination with unique referrer headers shown on the front end and in the header of the site as tracking.
 
 * There are many kinds of 2FA available, many third party integrations offer all of the below:
   * SMS/Voice one-time passcode (OTP)
@@ -67,8 +67,9 @@ Retrieving assets could pose a risk for businesses looking to tamper with or ste
 * A business will be asked to login and then further authenticate their badge retrieval by entering a one time passcode (OTP) or a token as described above
 * The assets are delivered once the user has authenticated
 * Once the badges are implemented into a website the consumer and business will be able to check the HTTP URL for a referrer which correlates to the business name and/or UID
-* Headers are part of the HTTP specification, defining the metadata of the message in both the HTTP request and response. While the HTTP message body is often meant to be read by the user, metadata is processed exclusively by the web browser and has been included in HTTP protocol - this makes them difficult to hack or replicate (although not completely impossible)
-* This is where a web user can literally see text or numbers which relate directly to the badges they may be looking at online -  for example if 'Nandos Preston' becomes part of the URL but the badge is on a page for a different restaurant, the user will know there is something wrong
+* Headers are part of the HTTP specification, defining the metadata of the message in both the HTTP request and response. While the HTTP message body is often meant to be read by the user, metadata is processed exclusively by the web browser and has been included in HTTP protocol
+* This metadata also allows the FSA to track where badges are appearing
+* A web user can see text or numbers within the URL which relate directly to the badges they may be looking at online -  for example if 'Nandos Preston' becomes part of the URL but the badge is on a page for a different restaurant, the user will know there is something wrong
 * API documentation will need to include instructions to set this header
 * If necessary, analytics on collected data can be developed to identify any unusual behaviour - this could include geo-locating requester IP addresses, or monitoring for unusual traffic spikes 
 *This could however be a significant undertaking and would need to be proportionate to identified risk of badges being misused
