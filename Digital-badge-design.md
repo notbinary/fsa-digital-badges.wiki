@@ -34,6 +34,10 @@
 * Full character sets available
 * Free and renders in majority of browser types 
 * Resembles the FHRS logo-font which is a custom design but not accessible
+* License available for free here: <https://fonts.google.com/specimen/Lato>
+
+![Uploaded file](uploads/Screenshot_2020-03-01_13.26.49.png)
+
 
 ### Language options
 * Exploration of a language toggle on badges to serve dual language display
