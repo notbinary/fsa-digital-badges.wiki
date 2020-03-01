@@ -34,7 +34,8 @@
 * A serverless design would be the recommended architecture here:
 ![Uploaded file](uploads/1_x_v5NRC3TTMt1MaYl1gMUg.jpeg)
 
-**[PAUL PLS ADD OLLIE'S DIAGRAM]**
+**Service map for asset delivery:**
+![Uploaded file](uploads/Service_blueprints_-_Copy_of_Technical_39concept39.jpg)
 
 ### Unique identifiers
 
