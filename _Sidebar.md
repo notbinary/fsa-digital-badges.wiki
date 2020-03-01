@@ -30,7 +30,7 @@
 
 **Future service design** 
 
-- [Digital badge designs](Digital-badge-designs)
+- [Digital badge design progression](Digital-badge-design)
 - [Badge design exploration](Badge-design-exploration)
 - [Badge Placement Prototype](Badge-Prototype-Used-For-Testing)
 - [Badge Delivery Prototype](Badge-Delivery-Prototype-Used-For-Testing)
