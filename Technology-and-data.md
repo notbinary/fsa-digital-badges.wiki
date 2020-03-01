@@ -74,4 +74,12 @@ Retrieving assets could pose a risk for businesses looking to tamper with or ste
 *This could however be a significant undertaking and would need to be proportionate to identified risk of badges being misused
 
 ### Automation
+* Alert local authorities when a new food businesses has been registered to FSA in their area
+* Alert FSA when a food business has not displayed after 90 days of accepting rating
+* Alert local authorities and automate prioritisation of new ratings, re-ratings or appeals
+* Alert local authorities when businesses are overdue inspection
+* Aggregate data on location, analysing if certain communities need help with digital display due to lack of resources or support (eg rural businesses over major cities) - map generated with hotspots for support or lack of participation
+* Automated delivery of digital badges once rating accepted
+* Automated UID generation on registering a new food business
+* Allow FSA, local authorities and businesses to control alerts or communications in relation to their badges
 
