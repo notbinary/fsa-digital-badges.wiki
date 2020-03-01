@@ -34,6 +34,8 @@
 * A serverless design would be the recommended architecture here:
 ![Uploaded file](uploads/1_x_v5NRC3TTMt1MaYl1gMUg.jpeg)
 
+**[PAUL PLS ADD OLLIE'S DIAGRAM]**
+
 ### Unique identifiers
 
 ### Authentication
