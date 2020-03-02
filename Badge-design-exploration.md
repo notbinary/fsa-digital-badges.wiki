@@ -18,11 +18,15 @@ Here, we explore a few options which are in-keeping with brand, context, languag
 ### Examples
 
 **Static assets for all platforms.**
+
+
 If a user wishes to only post a static asset to their website or social media platform, we felt the business name must be included to give authenticity to the badge - meaning only they can use it. 
 
 Apart from a  simple URL, this is the one asset which could work across all platforms. A simple image upload. 
 
 _Static examples_
+
+
 ![Uploaded file](uploads/Static_with_name.png)
 ![Uploaded file](uploads/Horizontal_badge_with_biz_name.png)
 
