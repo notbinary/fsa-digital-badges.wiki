@@ -44,6 +44,8 @@ Current system flaws will be highlighted:
 * Interpretation of numbers - lots of context needed. Pass/Fail would be easier to interpret 
 * Lots of time lags and inconsistencies in the LA current process will have a knock on effect to businesses
 
+![Uploaded file](uploads/Timings.jpg)
+
 ## Technology and data
 
 ### Challenges
