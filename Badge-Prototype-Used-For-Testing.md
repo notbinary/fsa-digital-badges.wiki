@@ -83,5 +83,28 @@ _Examples_
 ![Uploaded file](uploads/Order_page_52x.png)
 
 
+**Multiple location listings example**
+
+
+![Uploaded file](uploads/Finder_page2x.png)
+
+
+**Navigation example - 01**
+
+
+![Uploaded file](uploads/In_navigation_12x.png)
+
+
+**Navigation example - 02**
+
+
+![Uploaded file](uploads/In_navigation2x.png)
+
+
+**Mobile / Scalable smallest size examples**
+
+
+![Uploaded file](uploads/Mobile2x.png)
+
 
 
