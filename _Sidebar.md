@@ -21,7 +21,7 @@
 - [Legislation overview](Legislation-overview)
 - [Policy overview](Policy-overview)
 - [Data privacy](Data-privacy)
-- [Service experience blueprint](Service-experience-blueprint)
+- [Current service experience journey](Current-service-experience-journey)
 
 **What we learned** 
 - [Service users](Service-users) 
