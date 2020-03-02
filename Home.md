@@ -32,7 +32,7 @@ The policies that govern the service are all in place to maintain the safety and
 
 ## User needs
 
-[Insert a brief overview of the users of the service]
+The process needs to be simple and easy. Digital skills likely to be varied, and not necessarily a priority
 
 [Read more...](User-needs)
 
