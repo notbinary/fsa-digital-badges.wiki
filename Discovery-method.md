@@ -11,6 +11,19 @@ The FSA further makes uses of a two part discovery methodology. This discovery c
 
 ![Uploaded file](uploads/two_phase_disco.png)
 
+## Existing Research
+The team were provided with a range of reports and outputs from the previous discovery project as well as other workstreams. These included:
+* Fluxx Discovery report - This covered Business and Consumer research, personas, high level journeys, digital badge designs and user testing feedback.
+* Fluxx User personas - consumer personas
+* Fluxx User Journeys - consumers and small business owners
+* Fluxx Rapid Landscaping - detailing the range of different applications and platforms businesses could use to build their websites. 
+* Just Eat - ratings go digital user research report. This included findings from A/B testing, interviews and user testing covering user attitudes, understanding and response to digital badges, placement and design, both in qualitative feedback and impact on ordering.
+*  TNS BMRB Research: Food Standards Agency - Understanding Northern Ireland consumer needs around Food Hygiene Rating Scheme (FHRS) information in online retail environments
+FHRS Online Display in Wales Research report October 2019 - This report focused on consumer expectations and insights to inform placement of badges
+* All previous design files
+* API documentation
+
+
 ## Engagement
 
 The discovery team engaged in insight sessions with many key stakeholder and users from the FSA, Food bodies and food businesses. Each insight session was in the form of 1 hour interviews. 
