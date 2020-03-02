@@ -5,7 +5,7 @@
   * Inconsistent colouring (incorrect green)
   * Inconsistent font
   * No use of FSA logo (although queried if this is important)
-* Incompatible with small screens
+* Queried incompatibility with small screens
 * Placement for different business types is difficult to define
 * Accessibility questioned, however previous work does allude to following accessibility guidelines to AA standard
 * No language options due to work being solely commissioned by Northern Ireland team
