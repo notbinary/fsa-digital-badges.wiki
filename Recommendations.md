@@ -4,9 +4,9 @@
 
 ## Soon
 * Spend effort on cleaning up data, syncing database with MIS and improving search
-* Speed up inspection processes - digital by default (email out ratings, do inspections digitally etc)
-* If mandating display - make a minimum req of url link but encourage display of badge
-Consider segmenting businesses - focus on large/aggregators first
+* Speed up inspection processes - digital by default (for example, email out ratings, do inspections digitally, allow for better fast track ratings publication)
+* If mandating display - make a minimum requirement of a URL link initially for small businesses, but encourage display of badge
+Consider segmenting businesses - focus on large food groups, large franchises and aggregators first
 
 ## Later
 * Align and integrate RAFB with FHRS to ensure data is up to date and reflective of the changing food industry
