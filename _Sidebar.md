@@ -34,7 +34,7 @@
 
 - [Digital badge design progression](Digital-badge-design)
 - [Badge design exploration](Badge-design-exploration)
-- [Badge Placement Prototype](Badge-Prototype-Used-For-Testing)
+- [Badge Placement Prototypes](Badge-Placement-Prototypes)
 - [Badge Delivery Prototype](Badge-Delivery-Prototype-Used-For-Testing)
 - [Future service map](Future-service-map)
 - [Technology and data](Technology-and-data)
