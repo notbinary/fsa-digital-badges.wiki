@@ -2,8 +2,17 @@
 
 Phase 2 has focused on business needs and the support required to implement FHRS digital badges. 
 
-Previous research had focused on customers. We have summarised user needs and pain points below (from FLUXX discovery report, JustEat's FSA Ratings Go Online report and FHRS Online Display in Wales
-Research report ) are:
+Previous research had focused on customers. We have summarised user needs and pain points below from the following reports: 
+
+* Fluxx Discovery report - This covered Business and Consumer research, personas, high level journeys, digital badge designs and user testing feedback.
+* Fluxx User personas - consumer personas
+* Fluxx User Journeys - consumers and small business owners
+* Fluxx Rapid Landscaping - detailing the range of different applications and platforms businesses could use to build their websites.
+* Just Eat - ratings go digital user research report. This included findings from A/B testing, interviews and user testing covering user attitudes, understanding and response to digital badges, placement and design, both in qualitative feedback and impact on ordering.
+*  TNS BMRB Research: Food Standards Agency - Understanding Northern Ireland consumer needs around Food Hygiene Rating Scheme (FHRS) information in online retail environments
+FHRS Online Display in Wales Research report October 2019 - This report focused on consumer expectations and insights to inform placement of badges
+* All previous design files
+* API documentation
 
 ### Needs
 * Would like consistency of information available about ratings both online and in a physical environment - if it is mandatory offline it should also be so online
