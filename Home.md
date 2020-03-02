@@ -44,9 +44,9 @@ The process needs to be simple and easy. Digital skills likely to be varied, and
 
 ## Technology and data
 
-[Insert a brief overview of the technology that the service uses]
+Technology and data needs for FHRS digital badges are focused around legacy database migration and reconciliation, new business registration, UID, assets delivery, governance and automation. 
 
-[Read more...](Technology-and -data)
+[Read more...](Technology-and-data)
 
 ## Recommendations
 
