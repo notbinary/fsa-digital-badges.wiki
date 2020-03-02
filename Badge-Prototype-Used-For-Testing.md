@@ -23,3 +23,65 @@ _Recommendations:_
 
 _Examples_
 
+**Banner example - Landing page**
+
+
+![Uploaded file](uploads/Landing_page_-_012x.png)
+
+
+**Banner example - Landing page 02**
+
+
+![Uploaded file](uploads/Landing_page_-_022x.png)
+
+
+**Banner example - Landing page 03**
+
+
+![Uploaded file](uploads/Landing_page2x.png)
+
+
+**Listings / Search results page - Multiple ratings**
+
+
+![Uploaded file](uploads/Listing_page2x.png)
+
+
+**Sticker example - Order page 01**
+
+
+![Uploaded file](uploads/Order_page2x.png)
+
+
+**Sticker example - Order page 02**
+
+
+![Uploaded file](uploads/Order_page_12x.png)
+
+
+**Sticker example - Order page 03**
+
+
+![Uploaded file](uploads/Order_page_22x.png)
+
+
+**Sticker example - Order page 04**
+
+
+![Uploaded file](uploads/Order_page_32x.png)
+
+
+**Sticker example - Order page 05**
+
+
+![Uploaded file](uploads/Order_page_42x.png)
+
+
+**Sticker example - Order page 06**
+
+
+![Uploaded file](uploads/Order_page_52x.png)
+
+
+
+
