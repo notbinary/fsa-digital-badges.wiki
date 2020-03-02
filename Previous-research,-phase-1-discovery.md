@@ -1,4 +1,7 @@
 ## Customer needs
+
+Phase 2 has focused on business needs and the support required to implement FHRS digital badges. 
+
 Previous research had focused on customers. We have summarised user needs and pain points below (from FLUXX discovery report, JustEat's FSA Ratings Go Online report and FHRS Online Display in Wales
 Research report ) are:
 
