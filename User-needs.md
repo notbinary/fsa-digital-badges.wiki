@@ -1,11 +1,11 @@
 ## Business needs
-* The process needs to be simple and easy. Digital skills likely to be varied, and not necessarily a priority
-* Clear guidance of how to implement and placement guidelines and examples
+* For smaller owner/operators, managing websites isn't a priority. Skill levels are varied, therefore the process of displaying a digital badge needs to be simple and easy. 
+* Clear guidance of how to implement and placement guidelines and examples so they can get it right
 * Flexibility of badges to work in context of their brand and site design
 * Support if things go wrong 
-* Confidence that the ratings listed on FHRS is up to date (some said hourly), correct and matched to the right business
+* Confidence that the ratings listed on FHRS is up to date (Just Eat check hourly, UberEats every 4 hours), correct and matched to the right business
 * Data quality is high - consistency, governance
-* Search and filter of data is effective allow bulk downloads 
+* Search and filter functionality of database is effective to allow bulk downloads of data and badges
 * Fair warning before policy is introduced, so they know what is coming
 * Consistency of experience with Local Authorities - examples include: timeliness of service, receiving all ratings at head offices for group businesses
 * A clear understanding of who is going to enforce digital display and a line of communication for support
