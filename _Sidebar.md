@@ -27,6 +27,7 @@
 - [Service users](Service-users) 
 - [User needs](User-needs)
 - [Challenges and opportunities ](Challenges-and-opportunities)
+- [Gaps](Gaps)
 
 **Future service design** 
 
