@@ -23,6 +23,7 @@ FHRS Online Display in Wales Research report October 2019 - This report focused 
 * All previous design files
 * API documentation
 
+Having digested this information, the team focused on gaps and the objectives of this phase, to explore design, tech and implementation.
 
 ## Engagement
 
