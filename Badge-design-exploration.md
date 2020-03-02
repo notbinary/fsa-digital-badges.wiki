@@ -37,12 +37,14 @@ We were asked to explore the use of _bilingual_ digital badges to serve the Wels
 
 
 _Challenges:_
+
 * Show both Welsh and English language on the same badge
 * Show Welsh language first
 * Allow businesses to decide if they want bilingual or single language badges
 * Lots of information to display on smaller screens
 
 _Recommendations:_
+
 * Compromise and trial the use of a toggle badge, being _dual-language_ not strictly _bilingual_ due to space on small screens and accessibility requirements of font sizing
 * Allow businesses to choose if they want Welsh only, English only or Dual-language assets 
 * Test the use of iconography (flags) vs Text indicators vs no indicator just a switch
@@ -62,10 +64,34 @@ _Recommendations:_
 ![Uploaded file](uploads/88.png)
 
 
+** Banner examples**
 
 
+Whilst considering the placement of badges, we felt that consumers would be on a curve of awareness when it comes to seeing FHRS digitally. This pushed our thinking to make comparison to recent online policy programs such as Cookie Law, The modern slavery act and GDPR. In most cases, website are allowed to design their own interpretation of how a user is notified of a change in policy. 
 
-## Placement
+_Challenges:_
+* Disrupting consumer journeys and buying behaviour
+* Lowering the conversion rate of online ordering or booking
+* Implementing a banner which shows on any page from which a consumer lands
+  * After 'X' seconds dwell time?
+  * After 'X' % page scroll?
+  * After 'X' pages visited?
+* Design could conflict with business' website navigation and branding
+
+_Recommendations:_
+* In the early days of legislation, it could be that consumers are fine to see notification style alerts, designed like FHRS badges to raise awareness and engagement
+* As consumers become more aware of FHRS, businesses may not need to present them in such a disruptive way
+* Allow users to close the notification to drive engagement with it
+
+![Uploaded file](uploads/2.png)
 
 
-## Asset delivery
+![Uploaded file](uploads/2Group.png)
+
+
+![Uploaded file](uploads/33Group.png)
+
+
+![Uploaded file](uploads/Group.png)
+ 
+
