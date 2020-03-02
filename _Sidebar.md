@@ -21,6 +21,7 @@
 - [Legislation overview](Legislation-overview)
 - [Policy overview](Policy-overview)
 - [Data privacy](Data-privacy)
+- [Previous research, phase 1 discovery](Previous-research,-phase-1-discovery)
 - [Current service experience journey](Current-service-experience-journey)
 
 **What we learned** 
