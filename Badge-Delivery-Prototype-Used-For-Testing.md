@@ -1,3 +1,0 @@
-### Invision Snapshot
-
-### Sketch file
