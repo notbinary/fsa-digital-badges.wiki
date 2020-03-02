@@ -30,7 +30,7 @@ Specific needs/pain points relating to operating model variance
 * They are spending time and money, building their own 'clean' databases and doing up to hourly checks against FHRS to ensure they are up-to-date
 * They have set a standard of 2/3 and above ratings - they don't want to punish businesses by taking them off the site due to errors or time delays made by local authorities
 ### Virtual brands 
-* Don't want to receive multiple ratings for the different brands, when they are all based in the same place, with the same team and management. Recognition of this model - share a badge.
+* Don't want to receive multiple ratings for the different brands, when they are all based in the same place, with the same team and management. Recognition of this model - they should share a badge.
 ### Dark kitchens 
 * Want flexibility to move and trade where/when demand is high - using different premises to prepare food. 'Place-based ratings don't work in this context'
 
