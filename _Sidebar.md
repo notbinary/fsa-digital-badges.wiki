@@ -21,13 +21,13 @@
 - [Legislation overview](Legislation-overview)
 - [Policy overview](Policy-overview)
 - [Data privacy](Data-privacy)
-- [Previous research, phase 1 discovery](Previous-research,-phase-1-discovery)
 - [Current service experience journey](Current-service-experience-journey)
 
 **What we learned** 
 - [Service users](Service-users) 
 - [User needs](User-needs)
 - [Challenges and opportunities ](Challenges-and-opportunities)
+- [Previous research](Previous-research)
 - [Gaps](Gaps)
 
 **Future service design** 
