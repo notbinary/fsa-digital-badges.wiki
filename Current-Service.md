@@ -28,6 +28,8 @@ And an Digital Badge is generated which links back to the page:
 
 This solution does give businesses the basic tools to implement displaying a digital badge. 
 
+## Existing Services
+
 We have also discovered a number of Google Chrome Add Ons which layer the data and images pulled from the FSA across aggregator sites:
 
 ![Uploaded file](uploads/Screen_Shot_2020-03-02_at_20.54.50.png)
