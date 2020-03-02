@@ -95,3 +95,47 @@ _Recommendations:_
 ![Uploaded file](uploads/Group.png)
  
 
+![Uploaded file](uploads/Group_26.png)
+
+
+**Small screen examples**
+
+
+_Challenges:_
+* Less real estate to add a lot of information to
+* Accessibility means following a minimum font size of 16pt
+* Different browser rendering engines
+* Different screen sizes in general - no one size fits all, must be scalable
+* Adding language toggle or bilingual versions
+
+_Recommendations:_
+* A choice of assets from more information to less
+* A banner style which can stretch background to tablet size, before becoming a larger screen version
+
+![Uploaded file](uploads/English_Mobile_02.png)
+
+
+![Uploaded file](uploads/English_Mobile.png)
+
+
+![Uploaded file](uploads/English_scalable_02.png)
+
+
+![Uploaded file](uploads/English_scalable.png)
+
+
+![Uploaded file](uploads/Welsh_Mobile_2.png)
+
+
+![Uploaded file](uploads/Welsh_Mobile.png)
+
+
+![Uploaded file](uploads/Welsh_scalable_02.png)
+
+
+![Uploaded file](uploads/Welsh_scalable.png)
+
+
+![Uploaded file](uploads/Bilingual_mobile.png)
+
+
