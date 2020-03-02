@@ -19,10 +19,12 @@ Our work focused on how we might implement a mandatory policy for digital badges
 * Test brand recognition
 * Create digital brand guidelines
 
-### Implementation
+### Implementation/impact
 
 ### Challenges 
 * Group business owners raised the risk that if implementation was difficult to to, businesses might just opt out of having a website at all (or use other channels) rather than risk fines.
+* Commercial impact to businesses needs to be accounted for. Aggregators have set standards already (UberEats at 2 and above, JustEat and Deliveroo at 3 and above). Businesses may still be able to trade on the high street but can't on these platforms. Although standards will ultimately be driven up, there may be a significant commercial impact from mandating display online where user choice is high (they'll just choose somewhere else to eat).
+* There is a risk of consumer fatigue - as seen with cookies messaging. At first consumers are engaged, but after time, disregard the message without reading. Time will tell how consumers respond to ratings if mandated everywhere.
 * Some websites may not be responsive
 * Business websites are built on a wide range of platforms such as web-builders, custom CMS's or custom builds - support and guides will need to account for all of these different user types.
 * It will take a long time for news of new policy to be taken on
