@@ -1,16 +1,18 @@
+Our work focused on how we might implement a mandatory policy for digital badges. This meant understanding how the existing service currently works, exploring the challenges of digital badges and designing a future service where the new legislation would fit in to the existing system. Our research identified a range of challenges throughout this process, which we have detailed below, with corresponding recommendations.
+
 ## Design
 
 ### Challenges 
-* The badges will conflict with the business branding - how to ensure they aren’t confused / detrimental to each other
-* Not recognisable
-* Not enough context
-* Not accessible
-* Not in welsh/bilingual
-* Adhering to all these creates fairly large unwieldy badges - may be challenging to get businesses to integrate into their sites
+* The badges will conflict with the business branding - how to ensure they aren’t confused / detrimental to each other. 
+* Existing consumer research identified that the previous designs were not immediately recognisable as FHRS and therefore didn't mean much to users
+* Users also struggled to know what the value of the ratings were. Numbers alone were not enough context - they needed a scale and the associated text to make sense of them.
+* Existing designs did not meet accessibility reqirements.
+* For Welsh users the badges needed to be available in Welsh/bilingual
+* Designing to these criteria creates fairly large badges, which may be challenging to get businesses to integrate into their sites. Aggregate sites expressed that they wouldn't want to display these on results pages.
 
 ### Recommendations
-* Responsive design
-* Give a range to allow businesses an element of choice
+* Create responsive designs which work on mobile and desktop as well as other screens.
+* Give a range of badges to allow businesses an element of choice
 * Give the option of "minimum display" for social media (eg. a static asset)
 * Language toggle with switch to allow space for the badges on small screens
 * AA accessibility standard
@@ -20,11 +22,10 @@
 ### Implementation
 
 ### Challenges 
-* It will take a long time for news of new policy to be taken on
-* If it is harder to do than not do, businesses might just opt out of having a website (or use other channels)
-* Businesses may feel too much pressure to display and could resist
+* Group business owners raised the risk that if implementation was difficult to to, businesses might just opt out of having a website at all (or use other channels) rather than risk fines.
 * Some websites may not be responsive
-* A lot of website platforms to consider such as Web-builders, Custom CMS's or Custom builds 
+* Business websites are built on a wide range of platforms such as web-builders, custom CMS's or custom builds - support and guides will need to account for all of these different user types.
+* It will take a long time for news of new policy to be taken on
 
 ### Recommendations 
 * Provide businesses with a preview tool so they may see how badges interact with their own brand and select best placement based on guidelines
