@@ -57,3 +57,6 @@ Research report ) are:
 * With the lack of visual cues or information on food hygiene or quality, people rely on user reviews and other visual information. Google street view also gets used at a way to determine the standard of the establishment
 * Restaurants or food businesses that don’t display their food rating raise questions about their hygiene standards? What are you ashamed of?
 * How can they trust that businesses are displaying the correct rating?
+
+## Local Authorities - EHO's
+
