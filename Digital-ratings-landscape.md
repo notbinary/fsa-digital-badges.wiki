@@ -12,6 +12,6 @@ The way in which these tools sell in their service, is a very positive one drive
 
 **Trust pilot**
 
-(Widgets)[https://uk.business.trustpilot.com/features/trustbox-widgets] 
+[Widget system](https://uk.business.trustpilot.com/features/trustbox-widgets) 
 
 Trustpilot has a unique platform which allows users to configure their own widgets to add to their websites. The key thing here, is that statistics show the businesses how much a Trustpilot widget can benefit their conversion rates. Key marketing features like SEO, AB testing etc allow the business to have some control over the placement and usefulness of the widget. It also provides tracking analytics of interaction with it. 
