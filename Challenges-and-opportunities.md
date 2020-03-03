@@ -34,9 +34,6 @@ Our work focused on how we might implement a mandatory policy for digital badges
 * Add business name to badge if possible to provide an extra layer of security
 * Allow for batch export of badges for groups and chains
 
-
-* **NOTES FROM BUSINESSES TO BE ADDED HERE**
-
 ## Policy
 
 ### Challenges
