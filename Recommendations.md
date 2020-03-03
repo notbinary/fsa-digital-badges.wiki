@@ -1,3 +1,5 @@
+The future service described in the map describes how a fully integrated and mandated service would work. It has been created to set a vision, where all necessary changes to the existing service have been implemented. However, realistically this will not all happen at once, so we have broken down our recommendations to reflect what could be done now and where to focus efforts for the future.
+
 ## Now
 * Campaign to drive awareness of FHRS service which is already available
 * Create a suite of badges that are attractive to use and with guidelines of how to use them - encourage use rather than enforce
