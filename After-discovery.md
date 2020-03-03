@@ -19,7 +19,7 @@ This activity can inform the priorities for an extended alpha development phase,
 * DDAT community: additional challenge, support and potential wider FSA sharing
 * Other FSA discovery teams: shared learning, best practice
 
-## Alpha areas to focus
+## Alpha - areas to focus on
 During this project, we have recommended a number of initiatives which would need to be explored, prototyped and tested before moving to live. The next steps we would recommend are:
 * User testing of new badge designs across a range of websites and devices - with consumers
 * User test on-boarding process for business users
