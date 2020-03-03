@@ -26,6 +26,7 @@
 **What we learned** 
 - [Service users](Service-users) 
 - [User needs](User-needs)
+- [Digital ratings landscape](Digital-ratings-landscape)
 - [Challenges and opportunities ](Challenges-and-opportunities)
 - [Previous research](Previous-research)
 - [Gaps](Gaps)
