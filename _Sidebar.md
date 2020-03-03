@@ -38,7 +38,6 @@
 - [Digital badge design progression](Digital-badge-design)
 - [Badge design exploration](Badge-design-exploration)
 - [Badge Placement Prototypes](Badge-Placement-Prototypes)
-- [Badge delivery prototype](Badge-delivery-prototype)
 - [Technology and data](Technology-and-data)
 - [Recommendations](Recommendations)
 - [After discovery](After-discovery)
