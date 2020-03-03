@@ -20,7 +20,7 @@ This activity can inform the priorities for an extended alpha development phase,
 * Other FSA discovery teams: shared learning, best practice
 
 ## Alpha - areas to focus on
-During this project, we have recommended a number of initiatives which would need to be explored, prototyped and tested before moving to live. The next steps we would recommend are:
+During this project, we have recommended a number of initiatives which would need to be explored, prototyped and tested during and Alpha stage. The next steps we would recommend are:
 * User testing of new badge designs across a range of websites and devices - with consumers
 * User test on-boarding process for business users
 * Prototype tech solution - focusing on the badge 'selector' for users, where they choose which design they want, and can access the code. Also need to test creation of unique and trackable badges, and explore authenticity solutions such as 2 factor authentication.
