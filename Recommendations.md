@@ -4,10 +4,11 @@
 
 ## Soon
 * Spend effort on cleaning up data, syncing database with MIS and improving search
-* Speed up inspection processes - digital by default (for example, email out ratings, do inspections digitally, allow for better fast track ratings publication)
+* Speed up inspection processes - digital by default (for example, email out ratings, do inspections digitally, allow for better fast track ratings publication). Increased provision of EHOs and more consistency in governance around timings, costs and prioritisation.
 * If mandating display - make a minimum requirement of a URL link initially for small businesses, but encourage display of badge
-Consider segmenting businesses - focus on large food groups, large franchises and aggregators first
+* Consider segmenting businesses - focus on large food groups, large franchises and aggregators first
+
 
 ## Later
-* Align and integrate RAFB with FHRS to ensure data is up to date and reflective of the changing food industry
+* Align and integrate Register A Food Business with Food Hygiene Rating Scheme to ensure data is up to date and reflective of the changing food industry
 * Create UIDs to track and manage data
