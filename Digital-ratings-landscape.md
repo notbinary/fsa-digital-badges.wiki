@@ -48,6 +48,8 @@ Feefo offer **a lot** of support and guidance for anyone wanting to use their in
  
 
 **Glassdoor**
+
+
 Glassdoor follow a preference of 'ease of use' when it comes to placement; they specify _some|_ policy but it is light touch enough not to scare people off. 
 
 _Widgets may be placed on your websites, blogs, your pages at online social network or media sites (to the extent permitted by such sites), and other similar platforms. Glassdoor prohibits the placement of Widgets on websites, platforms or devices that include content that is offensive, abusive, harassing, threatening, discriminatory, vulgar, pornographic, or otherwise inappropriate as determined by Glassdoor in its sole discretion. You must place each Widget in a context appropriate to the content of the Widget, and any reference to Glassdoor or its products and services must be accurate._
