@@ -33,6 +33,7 @@
 **Future service design** 
 
 - [Future service map](Future-service-map)
+- [Benefits and impacts](Benefits-and-impacts)
 - [Digital badge design progression](Digital-badge-design)
 - [Badge design exploration](Badge-design-exploration)
 - [Badge Placement Prototypes](Badge-Placement-Prototypes)
