@@ -37,15 +37,15 @@ A retrospective is a ceremony held by an agile team at the end of each sprint to
 * Still struggling to get business users lined up for interviews
 
 ### Actions
-* Paul to chase status of scope 
+* Paul to chase status of scope and share 
 
 ## Sprint 4 (12/02/20 - 19/02/20)
 
 ### Went well
-* Scope finally agreed - we now have a clear view of what we need to deliver
+* Scope finally agreed (received 12 Feb) - we now have a confirmed view of what we need to deliver
 
 ### To improve
-* Need more business users to interview
+* Needed more business users to interview
 
 ### Actions
 *
@@ -53,10 +53,11 @@ A retrospective is a ceremony held by an agile team at the end of each sprint to
 ## Sprint 5 - final retro (19/02/20 - 26/02/20)
 
 ### Went well
-* 
+* LA workshop went down well - despite issues with the hotel projector! 
 
 ### To improve
-*
+* LA workshop ate into our last week quite a bit 
+* Still a lot of outstanding design work to upload - wiki uploader is slow
 
 ### Actions
-*
+* Paul to arrange 
