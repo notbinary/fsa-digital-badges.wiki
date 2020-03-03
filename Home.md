@@ -38,7 +38,7 @@ The process needs to be simple and easy. Digital skills likely to be varied, and
 
 ## Digital badge designs
 
-[Insert a brief overview of how the service operates]
+The learning curve of consumers will change over time, some learnings could be taken from other policy implementation over recent past such as cookie law, GDPR or The Modern Slavery Act. As a research group, we found that awareness is key for both businesses and consumers and any decision for digital display must be accompanied by a through-the-line campaign for awareness over a structured period of time.
 
 [Read more...](Digital-badge-designs)
 
