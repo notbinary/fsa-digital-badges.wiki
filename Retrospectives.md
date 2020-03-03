@@ -48,7 +48,7 @@ A retrospective is a ceremony held by an agile team at the end of each sprint to
 * Needed more business users to interview
 
 ### Actions
-*
+* Continue to chase for business contacts
 
 ## Sprint 5 - final retro (19/02/20 - 26/02/20)
 
