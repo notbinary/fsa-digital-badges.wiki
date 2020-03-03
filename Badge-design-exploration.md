@@ -17,18 +17,31 @@ Here, we explore a few options which are in-keeping with brand, context, languag
 
 ### Examples
 
-**Static assets for all platforms**
+**Static assets with business name**
 
 
 If a user wishes to only post a static asset to their website or social media platform, we felt the business name must be included to give authenticity to the badge - meaning only they can use it. 
 
 Apart from a  simple URL, this is the one asset which could work across all platforms. A simple image upload. 
 
+_Challenges:_
+* Chains have a lot of businesses with the same name, so this could potentially confuse users
+  * eg Nandos _all_ or Nandos _Sheffield_
+* Limitations on space on the badge for dual language on small screens
+
+_Recommendations:_
+* Encourage use with added information on page, such as placing with location details for context
+* Encourage accompaniment of a live link to open data on FSA website
+
 
 ![Uploaded file](uploads/Static_with_name.png)
 
 
 ![Uploaded file](uploads/Horizontal_badge_with_biz_name.png)
+
+
+![Uploaded file](uploads/hibagin_mobile.png)
+
 
 **Dual language examples**
 
