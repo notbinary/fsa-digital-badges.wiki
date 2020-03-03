@@ -28,3 +28,5 @@ This discovery goal is to inform the next phase of the Digital Badges project. T
 That FHRS digital badges can be implemented if online display is made mandatory in Wales and Northern Ireland. 
 
 Given that a set of digital tools are made available to business users. 
+
+All registered food businesses should be included in the scheme to reflect the offline experience.
