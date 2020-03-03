@@ -1,4 +1,4 @@
-![2x](Desktop-HD-2x.png)
+![2x](uploads/Desktop-HD-2x.png)
 
 ![1-2x](Desktop-HD-2x-1.png)
 
