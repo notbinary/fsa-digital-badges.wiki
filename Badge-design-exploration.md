@@ -77,7 +77,7 @@ _Recommendations:_
 ![Uploaded file](uploads/88.png)
 
 
-** Banner examples**
+**Banner examples**
 
 
 Whilst considering the placement of badges, we felt that consumers would be on a curve of awareness when it comes to seeing FHRS digitally. This pushed our thinking to make comparison to recent online policy programs such as Cookie Law, The modern slavery act and GDPR. In most cases, website are allowed to design their own interpretation of how a user is notified of a change in policy. 
