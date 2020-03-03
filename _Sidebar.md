@@ -32,11 +32,11 @@
 
 **Future service design** 
 
+- [Future service map](Future-service-map)
 - [Digital badge design progression](Digital-badge-design)
 - [Badge design exploration](Badge-design-exploration)
 - [Badge Placement Prototypes](Badge-Placement-Prototypes)
 - [Badge delivery prototype](Badge-delivery-prototype)
-- [Future service map](Future-service-map)
 - [Technology and data](Technology-and-data)
 - [Recommendations](Recommendations)
 - [After discovery](After-discovery)
