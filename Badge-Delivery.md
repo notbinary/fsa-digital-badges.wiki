@@ -27,4 +27,35 @@ _Challenges:_
 * Choosing a badge that works best for your platform or business type
 
 _Recommendations:_
-* 
+* Give the businesses the option to select which kind of asset they want to use
+* Taking inspiration from asset serving platforms such as Giphy, offer an array of links for each design type - including static download
+* Keep the open data on FHRS website, but potentially add a layer of security for accessing embed codes for digital badges (such as 2FA but not compulsory)
+* Allow for larger businesses to export multiple registered business' badges at once
+* Require a dedicated digital manager and fallback contact for each business, who can verify any incorrect data or badges
+* Give businesses a preview tool, so they may see how the badges look on their platform when selecting a design type
+  * Enter a business URL
+  * Choose a design
+  * Choose a placement 
+  * See preview of badge
+  * Export screengrab of preview for implementation help or support
+
+![2x](uploads/Desktop-HD-2x.png)
+
+![1-2x](uploads/Desktop-HD-1-2x.png)
+
+![2-2x](uploads/Desktop-HD-2-2x.png)
+
+![3-2x](uploads/Desktop-HD-3-2x.png)
+
+![4-2x](uploads/Desktop-HD-4-2x.png)
+
+![5-2x](uploads/Desktop-HD-5-2x.png)
+
+![6-2x](uploads/Desktop-HD-6-2x.png)
+
+![7-2x](uploads/Desktop-HD-7-2x.png)
+
+
+
+
+
