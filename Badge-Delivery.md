@@ -21,6 +21,7 @@ _Recommendations:_
 
 _Challenges:_
 * Authenticity: how do consumers know the business is using the right rating and not someone else's?
+* Authenticity: How do aggregators access lots of badges without 'stealing'?
 * Data error: what happens when a business' badge doesn't work?
 * Accessing large sets of badges for chains, aggregators and groups
 * Business managers not understanding the onboarding and access process
@@ -39,19 +40,50 @@ _Recommendations:_
   * See preview of badge
   * Export screengrab of preview for implementation help or support
 
+**Business searches for rating**
+
+
 ![2x](uploads/Desktop-HD-2x.png)
+
+
+**Sees listings to find their business**
+
 
 ![1-2x](uploads/Desktop-HD-1-2x.png)
 
+
+**Lands on correct rating page and sees a CTA to retrieve digital badge**
+
+
 ![2-2x](uploads/Desktop-HD-2-2x.png)
+
+
+**Optional added authenticity layer, asks business to enter a 2FA code sent to specified device or using an app - this allows them to feel secure in the access to their rating**
+
 
 ![3-2x](uploads/Desktop-HD-3-2x.png)
 
+
+**Selects a badge design, sees a list of options for implementation and guidelines for onboarding**
+
+
 ![4-2x](uploads/Desktop-HD-4-2x.png)
+
+
+**Has the option to preview badge in placement before implementation**
+
 
 ![5-2x](uploads/Desktop-HD-5-2x.png)
 
+
+**Chains or aggregators have the option to select multiple ratings for export, optional added 2FA layer to retrieve these**
+
+
 ![6-2x](uploads/Desktop-HD-6-2x.png)
+
+
+**Data export for multiple ratings**
+
 
 ![7-2x](uploads/Desktop-HD-7-2x.png)
 
