@@ -4,8 +4,6 @@
 
 ### Stimuli
 
-!(Nandos-desktop-details.png)
-
 
 ### Question summaries
 
