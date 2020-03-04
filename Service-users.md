@@ -50,4 +50,21 @@ Local Authorities
 * Environmental Health Officers
 
 
+***
+
+## Consumers
+
+There are a range of consumer types as identified in the Fluxx Report with varying levels of interest in both food and food hygiene:
+
+* Cautious Connoisseur
+“It should be mandatory over here. I feel like every restaurant over here should have it up”
+
+* Cheery Chancer
+“I’ve ordered from places that I have no idea what the hygiene is like or what the kitchen is like”
+
+* Moderately Mindful
+”I’ll won’t take a chance with my family. I don’t want to be dealing with sick kids for days”
+
+* Disinterested Diner
+“I wouldn’t worry about it. I’ve been there before so I know what the place is like”
 
