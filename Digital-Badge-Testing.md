@@ -2,13 +2,11 @@
 
 ![Uploaded file](uploads/Screenshot_2020-03-01_13.40.48.png)
 
-### Stimuli
-
-
 ### Question summaries
+[link text](uploads/Survey-Responses-Stakeholder.pdf)
 
 
-## Businesses design survey response - *awaiting results*
+### Stimuli
 
 ![alt text](uploads/Final.png)
 ![alt text](uploads/Nandos-desktop-details.png)
@@ -27,4 +25,5 @@
 ![alt text](uploads/Nandos-mobile-restaurant-page-02.png)
 ![alt text](uploads/Unicode.png)
 [link text](uploads/Responses_All_200303.pdf)
-[link text](uploads/Survey-Responses-Stakeholder.pdf)
+
+## Businesses design survey response - *awaiting results*
