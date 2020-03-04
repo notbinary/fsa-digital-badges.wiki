@@ -4,7 +4,7 @@
 
 ### Stimuli
 
-![stimuli 01](Nandos-desktop-details.png)
+!(Nandos-desktop-details.png)
 
 
 ### Question summaries
