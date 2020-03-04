@@ -2,9 +2,8 @@
 
 ![Uploaded file](uploads/Screenshot_2020-03-01_13.40.48.png)
 
-### Question summaries
-[link text](uploads/Survey-Responses-Stakeholder.pdf)
-
+### Stakeholder question summaries
+[Questionnaire survey response](uploads/Survey-Responses-Stakeholder.pdf)
 
 ### Stimuli
 
