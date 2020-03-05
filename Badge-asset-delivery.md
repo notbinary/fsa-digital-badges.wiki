@@ -6,10 +6,10 @@
 ## Get your badge
 ![4-2x](uploads/Desktop-HD-4-2x.png)
 ## Two factor autherntication
-
+![5-2x](uploads/Desktop-HD-5-2x.png)
 ## Choose your badge type and copy your code snippet
 ![6-2x](uploads/Desktop-HD-6-2x.png)
-![5-2x](uploads/Desktop-HD-5-2x.png)
+
 ## Preview your badge
 
 ![7-2x](uploads/Desktop-HD-7-2x.png)
